@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import Script from 'next/script';
 import './globals.css';
 import {
   Navbar,
@@ -14,7 +15,7 @@ const config = SITE_CONFIGS.ramji4;
 export const metadata: Metadata = {
   metadataBase: new URL('https://ramji247ipl.com'),
   title: {
-    default: "RAMJI247 | The Ultimate IPL Tournament & Cricket Trading Arena",
+    default: "RAMJI247 | IPL Tournament Guides & Cricket Exchange Arena",
     template: "%s | RAMJI247",
   },
   description: config.description,
@@ -91,9 +92,17 @@ export default function RootLayout({
         'name': config.name,
         'url': config.domain,
         'logo': `${config.domain}/images/logo.png`,
+        'sameAs': [
+          'https://www.ramji247sport.com/',
+          'https://www.ramji247id.com/',
+          'https://ramji247cricket.live/',
+          'https://ramji247online.com/',
+          'https://wa.me/918360750829'
+        ],
         'contactPoint': {
           '@type': 'ContactPoint',
           'telephone': `+91-${config.whatsappNumber}`,
+          'email': 'support@ramji247ipl.com',
           'contactType': 'customer service',
         }
       }
@@ -103,20 +112,17 @@ export default function RootLayout({
   return (
     <html lang="en" className="dark">
       <head>
-        {/* Google Tag Manager */}
-        <script
-          dangerouslySetInnerHTML={{
-            __html: `(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-})(window,document,'script','dataLayer','GTM-TDCVDVXL');`,
-          }}
-        />
-        {/* End Google Tag Manager */}
         <JsonLd data={jsonLdData} />
       </head>
       <body className="bg-[#040914] text-neutral-100 flex flex-col min-h-screen antialiased selection:bg-sky-500 selection:text-black">
+                {/* Google Tag Manager (non-blocking) */}
+        <Script id="gtm-script" strategy="afterInteractive">
+          {`(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-TDCVDVXL');`}
+        </Script>
         {/* Google Tag Manager (noscript) */}
         <noscript>
           <iframe

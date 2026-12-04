@@ -12,6 +12,8 @@ export interface BlogPost {
   heroImage: string;
   heroImageAlt?: string;
   heroImageCaption?: string;
+  heroImageWidth?: number;
+  heroImageHeight?: number;
   summary: string;
   tableOfContents: { id: string; label: string }[];
   faqs: { q: string; a: string }[];
@@ -19,6 +21,432 @@ export interface BlogPost {
 }
 
 export const RAMJI4_BLOG_POSTS: BlogPost[] = [
+  {
+    slug: 'r-ashwin-ipl-pay-model-marco-jansen-debate-december-2026',
+    title: "R Ashwin Defends IPL Pay Model as Marco Jansen's Exit Sparks a Bigger Debate",
+    shortTitle: "R Ashwin Defends IPL Pay Model",
+    metaTitle: "R Ashwin Defends IPL Pay Model Amid Player Debate | Ramji247 IPL",
+    metaDescription: "R Ashwin says IPL players are compensated very well as Marco Jansen's decision and Sam Billings' comments reignite debate about player revenue share.",
+    category: "Daily Sports Update",
+    readTime: "2 Min Read",
+    publishedDate: "2 December 2026",
+    isoDate: "2026-12-02T00:00:00.000Z",
+    author: "RAMJI247 IPL Editorial Desk",
+    heroImage: '/images/blog/ramji247ipl-com-02-dec-2026.webp',
+    heroImageAlt: "Illustrative editorial portrait of an Indian spin bowler speaking at a cricket media conference",
+    heroImageCaption: "Illustrative AI-generated image for editorial context; not an actual event photograph.",
+    heroImageWidth: 320,
+    heroImageHeight: 175,
+    summary: "Former India spinner R Ashwin has defended the IPL's player payment structure after Marco Jansen's exit and Sam Billings' revenue-share comments sparked debate around overseas commitment and workload.",
+    tableOfContents: [
+      { id: "why-debate-returned", label: "Why the debate has returned" },
+      { id: "ashwins-argument", label: "Ashwin's argument" },
+      { id: "not-only-contract", label: "It is not only about the contract amount" },
+      { id: "why-indian-talent", label: "Why Indian talent matters" },
+      { id: "bigger-ipl-question", label: "The bigger IPL question" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <section id="why-debate-returned" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Why the debate has returned
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">The discussion gathered pace after South African all-rounder Marco Jansen decided to step away from the IPL. Former England wicketkeeper Sam Billings also questioned how much of the league's revenue reaches players, adding another layer to the conversation.</p>
+      </section>
+      <section id="ashwins-argument" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Ashwin's argument
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">Ashwin said IPL players are already compensated very well. He also argued that comparing the IPL directly with the NBA is not straightforward because the competitions have different calendars, commercial structures and player pathways.</p>
+      </section>
+      <section id="not-only-contract" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          It is not only about the contract amount
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">For overseas players, the decision to take part can involve international commitments, workload, recovery time and opportunities in other leagues. Franchises, meanwhile, need clarity on availability so they can plan squads and replacements.</p>
+      </section>
+      <section id="why-indian-talent" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Why Indian talent matters
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">Ashwin believes the depth of Indian cricket gives IPL teams options even if overseas availability becomes less predictable. Strong domestic performances can create opportunities and keep competition for places intense.</p>
+      </section>
+      <section id="bigger-ipl-question" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          The bigger IPL question
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">The debate is unlikely to end with one interview. The league will continue to balance player welfare, franchise planning and its commercial model. Ashwin's comments provide one experienced player's view, while critics are asking whether the system should evolve.</p>
+      </section>
+
+      <section id="sources" class="mb-8">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Sources
+        </h2>
+        <ul class="list-disc pl-6 text-slate-300 space-y-2">
+          <li>Moneycontrol – Ashwin responds to the IPL remuneration debate: <a href="https://www.moneycontrol.com/sports/cricket/ipl/r-ashwin-defends-ipl-s-pay-structure-after-sam-billings-criticism-says-players-are-compensated-very-very-very-well-article-14093701.html" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline">moneycontrol.com</a></li>
+          <li>The Times of India – Ashwin on IPL compensation: <a href="https://timesofindia.indiatimes.com/sports/cricket/ipl/top-stories/ipl-really-compensate-you-financially-very-well-r-ashwin-amid-debate-over-players-skipping-league/articleshow/136357099.cms" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline">timesofindia.indiatimes.com</a></li>
+        </ul>
+        <p class="text-xs text-slate-400 italic mt-6 pt-4 border-t border-slate-800">
+          Editorial note: Prepared on 2 December 2026 from cited sources. Illustrative editorial image used for context.
+        </p>
+      </section>
+    `
+  },
+  {
+    slug: 'marco-jansen-walks-away-from-ipl-2026',
+    title: "Marco Jansen Walks Away From IPL: The South African All-Rounder Explains His Decision",
+    shortTitle: "Marco Jansen Steps Away From IPL",
+    metaTitle: "Marco Jansen Walks Away From IPL: The South African All-Rounder Explains His Decision",
+    metaDescription: "South Africa all-rounder Marco Jansen has stepped away from the IPL, citing the demands of time away from home and the need to protect his well-being.",
+    category: "Daily Sports Editorial",
+    readTime: "2 Min Read",
+    publishedDate: "30 November 2026",
+    isoDate: "2026-11-30T00:00:00.000Z",
+    author: "RAMJI247 IPL Editorial Desk",
+    heroImage: '/images/blog/ramji247ipl-30-nov-2026.webp',
+    heroImageAlt: "South African fast bowling all-rounder Marco Jansen on a cricket field",
+    heroImageCaption: "Jansen's decision is a major squad development ahead of the next IPL season.",
+    heroImageWidth: 1200,
+    heroImageHeight: 675,
+    summary: "Retained Punjab Kings all-rounder Marco Jansen has announced he is stepping away from the Indian Premier League to balance international commitments, time away from home, and mental well-being.",
+    tableOfContents: [
+      { id: "unexpected-development", label: "An unexpected IPL development" },
+      { id: "why-jansen-made-call", label: "Why Jansen made the call" },
+      { id: "valuable-all-rounder", label: "A valuable all-round option" },
+      { id: "what-means-pbks", label: "What it means for Punjab Kings" },
+      { id: "takeaway", label: "The takeaway" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <section id="unexpected-development" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          An unexpected IPL development
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">South African all-rounder Marco Jansen has announced that he is stepping away from the Indian Premier League. The decision is a surprise because he had been retained by Punjab Kings ahead of the next season.</p>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">The 26-year-old's announcement has quickly become one of the biggest IPL talking points as teams continue shaping their squads.</p>
+      </section>
+      <section id="why-jansen-made-call" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Why Jansen made the call
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">Jansen pointed to the challenge of balancing international cricket with the extended time away from home required by franchise leagues. He also referred to his mental well-being and the need to maintain the right balance to perform at his best.</p>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">He made clear that his commitment to South Africa remains important. The decision is about stepping away from the IPL rather than walking away from cricket.</p>
+      </section>
+      <section id="valuable-all-rounder" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          A valuable all-round option
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">Jansen has built a reputation as a left-arm fast bowler who can extract bounce and contribute useful runs down the order. His height and ability to bowl in different phases have made him an attractive T20 option.</p>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">He previously represented Mumbai Indians and Sunrisers Hyderabad before joining Punjab Kings.</p>
+      </section>
+      <section id="what-means-pbks" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          What it means for Punjab Kings
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">Punjab Kings will now need to review their squad balance and overseas options. A retained player stepping away can change planning around the auction and the team's combination.</p>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">The wider conversation is also about workload, travel and how players balance national duty with long franchise seasons.</p>
+      </section>
+      <section id="takeaway" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          The takeaway
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">Jansen's exit is a reminder that modern franchise cricket involves more than contracts and auction prices. Player well-being and international commitments can shape major team decisions.</p>
+      </section>
+
+      <section id="sources" class="mb-8">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Sources
+        </h2>
+        <ul class="list-disc pl-6 text-slate-300 space-y-2">
+          <li>The Indian Express – Marco Jansen walks away from IPL, 30 November 2026: <a href="https://indianexpress.com/article/sports/cricket/marco-jansen-walks-away-from-ipl-and-he-may-not-be-the-last/" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline">indianexpress.com</a></li>
+          <li>Rediff – Why Marco Jansen has retired from the IPL: <a href="https://www.rediff.com/cricket/report/why-marco-jansen-has-retired-from-the-ipl/20261130.htm" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline">rediff.com</a></li>
+        </ul>
+        <p class="text-xs text-slate-400 italic mt-6 pt-4 border-t border-slate-800">
+          Editorial note: Prepared for publication dated 30 November 2026 using reports available on that date.
+        </p>
+      </section>
+    `
+  },
+  {
+    slug: 'ipl-2027-auction-2027-team-wise-purse-slots',
+    title: "IPL 2027 Auction: LSG Lead the Purse Race with ₹47.45 Crore — Full Team Budget Breakdown",
+    shortTitle: "IPL 2027 Full Team Budget Breakdown",
+    metaTitle: "IPL 2027 Auction: LSG Lead the Purse Race with ₹47.45 Crore — Full Team Budget Breakdown",
+    metaDescription: "Lucknow Super Giants have the biggest IPL 2027 auction purse at ₹47.45 crore. Check all 10 teams' remaining budgets, vacant slots and the December 16 auction date.",
+    category: "Daily Sports Editorial",
+    readTime: "2 Min Read",
+    publishedDate: "29 November 2026",
+    isoDate: "2026-11-29T00:00:00.000Z",
+    author: "RAMJI247 IPL Editorial Desk",
+    heroImage: '/images/blog/ramji247ipl-com-29-nov-2026.webp',
+    heroImageAlt: "Cricket franchise officials reviewing player lists and auction strategy at a conference table",
+    heroImageCaption: "The ten IPL franchises have ₹297.95 crore combined and 66 squad places to fill at the 2027 player auction.",
+    heroImageWidth: 510,
+    heroImageHeight: 510,
+    summary: "Ahead of the December 16 IPL 2027 mini-auction in Goa, Lucknow Super Giants hold the largest remaining purse at ₹47.45 crore, followed by KKR (₹41.65 crore) and SRH (₹40.15 crore).",
+    tableOfContents: [
+      { id: "purse-race", label: "The purse race is taking shape" },
+      { id: "all-10-teams", label: "All 10 teams: remaining purse and slots" },
+      { id: "why-numbers-matter", label: "Why the numbers matter" },
+      { id: "key-auction-dates", label: "Key auction dates" },
+      { id: "takeaway", label: "The takeaway" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <section id="purse-race" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          The purse race is taking shape
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">The IPL 2027 mini-auction is scheduled for December 16 at ITC Grand Goa, and the official retention figures show a clear gap between the teams' spending power.</p>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">Lucknow Super Giants enter with the biggest remaining purse: ₹47.45 crore. Kolkata Knight Riders are next with ₹41.65 crore, followed by Sunrisers Hyderabad at ₹40.15 crore.</p>
+      </section>
+      <section id="all-10-teams" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          All 10 teams: remaining purse and slots
+        </h2>
+        <ul class="list-disc pl-6 text-slate-300 space-y-2">
+          <li><strong>Lucknow Super Giants</strong> — ₹47.45 crore; 7 slots.</li>
+          <li><strong>Kolkata Knight Riders</strong> — ₹41.65 crore; 8 slots.</li>
+          <li><strong>Sunrisers Hyderabad</strong> — ₹40.15 crore; 7 slots.</li>
+          <li><strong>Delhi Capitals</strong> — ₹39.50 crore; 9 slots.</li>
+          <li><strong>Mumbai Indians</strong> — ₹32.60 crore; 9 slots.</li>
+          <li><strong>Chennai Super Kings</strong> — ₹28.05 crore; 6 slots.</li>
+          <li><strong>Rajasthan Royals</strong> — ₹27.05 crore; 6 slots.</li>
+          <li><strong>Punjab Kings</strong> — ₹18.60 crore; 6 slots.</li>
+          <li><strong>Royal Challengers Bengaluru</strong> — ₹14.15 crore; 5 slots.</li>
+          <li><strong>Gujarat Titans</strong> — ₹8.75 crore; 3 slots.</li>
+        </ul>
+      </section>
+      <section id="why-numbers-matter" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Why the numbers matter
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">The ten franchises have ₹297.95 crore available in total and 66 squad positions to fill, including 25 overseas slots. That means teams must weigh player roles, overseas availability and squad balance rather than simply chasing the biggest names.</p>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">LSG have the most room to manoeuvre, while Gujarat Titans have the smallest purse and only three vacancies. A smaller budget does not rule out smart buying, but it leaves less room for expensive mistakes.</p>
+      </section>
+      <section id="key-auction-dates" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Key auction dates
+        </h2>
+        <ul class="list-disc pl-6 text-slate-300 space-y-2">
+          <li><strong>Final player list:</strong> scheduled for 4 December 2026.</li>
+          <li><strong>Auction:</strong> 16 December 2026.</li>
+          <li><strong>Venue:</strong> ITC Grand Goa.</li>
+          <li><strong>Start time:</strong> 11:00 AM IST.</li>
+        </ul>
+      </section>
+      <section id="takeaway" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          The takeaway
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">LSG lead the budget table, but the auction will be decided by how well each team fills its remaining roles. Keep an eye on the final player list on December 4 for the next major update.</p>
+      </section>
+
+      <section id="sources" class="mb-8">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Sources
+        </h2>
+        <ul class="list-disc pl-6 text-slate-300 space-y-2">
+          <li>BCCI / IPL official retention announcement, 18 November 2026: <a href="https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline">iplt20.com</a></li>
+          <li>IPL official 2027 auction page: <a href="https://www.iplt20.com/auction/2027" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline">iplt20.com/auction/2027</a></li>
+        </ul>
+        <p class="text-xs text-slate-400 italic mt-6 pt-4 border-t border-slate-800">
+          Editorial note: Prepared from sources available on 29 November 2026.
+        </p>
+      </section>
+    `
+  },
+  {
+    slug: 'ipl-2027-auction-team-wise-purse-lsg-gt-budget',
+    title: "IPL 2027 Auction: LSG Hold the Biggest Purse While Gujarat Titans Face a Tight Budget",
+    shortTitle: "IPL 2027: LSG Biggest Purse vs GT Budget",
+    metaTitle: "IPL 2027 Auction: LSG Hold the Biggest Purse While Gujarat Titans Face a Tight Budget",
+    metaDescription: "Lucknow Super Giants enter the IPL 2027 auction with ₹47.45 crore, the biggest remaining purse. Gujarat Titans have ₹8.75 crore and three slots.",
+    category: "Daily Sports Editorial",
+    readTime: "2 Min Read",
+    publishedDate: "28 November 2026",
+    isoDate: "2026-11-28T00:00:00.000Z",
+    author: "RAMJI247 IPL Editorial Desk",
+    heroImage: '/images/blog/ramji247ipl-com-28-nov-2026.webp',
+    heroImageAlt: "IPL franchise representatives reviewing team strategy and player lists at an auction table",
+    heroImageCaption: "Franchise budgets will shape the strategy at the IPL 2027 player auction in Goa.",
+    heroImageWidth: 510,
+    heroImageHeight: 500,
+    summary: "Lucknow Super Giants enter the IPL 2027 auction with a league-leading ₹47.45 crore purse, whereas Gujarat Titans face a tight ₹8.75 crore budget across three remaining squad slots.",
+    tableOfContents: [
+      { id: "different-budgets", label: "One auction, very different budgets" },
+      { id: "most-money-left", label: "Who has the most money left?" },
+      { id: "tight-budget-teams", label: "The tight-budget teams" },
+      { id: "franchise-purse-snapshot", label: "Franchise purse snapshot" },
+      { id: "what-fans-watch", label: "What should fans watch?" },
+      { id: "takeaway", label: "The takeaway" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <section id="different-budgets" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          One auction, very different budgets
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">The IPL 2027 auction is approaching, and the ten franchises are heading into it with very different financial room. Lucknow Super Giants have the largest remaining purse at ₹47.45 crore, while Gujarat Titans have the smallest at ₹8.75 crore.</p>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">That gap could shape how aggressively teams bid when the auction takes place on December 16 at ITC Grand Goa.</p>
+      </section>
+      <section id="most-money-left" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Who has the most money left?
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">LSG lead with ₹47.45 crore and seven available slots. Kolkata Knight Riders follow with ₹41.65 crore and eight slots, while Sunrisers Hyderabad have ₹40.15 crore and six slots.</p>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">Delhi Capitals have ₹39.50 crore remaining with nine slots. Mumbai Indians have ₹32.60 crore and nine slots, giving them room to add depth across several roles.</p>
+      </section>
+      <section id="tight-budget-teams" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          The tight-budget teams
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">Gujarat Titans have ₹8.75 crore left for three slots. Royal Challengers Bengaluru have ₹14.15 crore and five slots, while Punjab Kings have ₹18.60 crore and six slots.</p>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">Chennai Super Kings have ₹28.05 crore available and six slots. Rajasthan Royals have ₹26.05 crore and six slots, according to the official retention table.</p>
+      </section>
+      <section id="franchise-purse-snapshot" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Franchise purse snapshot
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">LSG ₹47.45 crore / 7 slots; KKR ₹41.65 crore / 8; SRH ₹40.15 crore / 6; DC ₹39.50 crore / 9; MI ₹32.60 crore / 9; CSK ₹28.05 crore / 6; RR ₹26.05 crore / 6; PBKS ₹18.60 crore / 6; RCB ₹14.15 crore / 5; GT ₹8.75 crore / 3.</p>
+      </section>
+      <section id="what-fans-watch" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          What should fans watch?
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">A large purse does not automatically mean a better auction. Teams must balance role requirements, overseas limits and vacant places. A franchise with fewer slots may spend heavily on one or two priority players, while another may spread its budget.</p>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">The final player pool is scheduled for release on December 4, giving teams and fans the next major date to watch.</p>
+      </section>
+      <section id="takeaway" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          The takeaway
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">LSG have the strongest spending position on paper, while Gujarat Titans must be selective with a much smaller purse. Auction strategy will matter as much as the money available.</p>
+      </section>
+
+      <section id="sources" class="mb-8">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Sources
+        </h2>
+        <ul class="list-disc pl-6 text-slate-300 space-y-2">
+          <li>IPL official retention and purse table, 18 November 2026: <a href="https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline">iplt20.com (Retentions)</a></li>
+          <li>IPL official auction register, 25 November 2026: <a href="https://www.iplt20.com/news/article/1-220-players-feature-on-auction-register-for-tata-ipl-2027-player-auction" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline">iplt20.com (Register)</a></li>
+        </ul>
+        <p class="text-xs text-slate-400 italic mt-6 pt-4 border-t border-slate-800">
+          Editorial note: Prepared from sources available on 28 November 2026.
+        </p>
+      </section>
+    `
+  },
+  {
+    slug: 'ipl-2027-auction-1220-players-66-spots',
+    title: "IPL 2027 Auction: 1,220 Players Register, but Only 66 Squad Spots Are Available",
+    shortTitle: "IPL 2027 Auction: 1,220 Players for 66 Spots",
+    metaTitle: "IPL 2027 Auction: 1,220 Players Register, but Only 66 Squad Spots Are Available",
+    metaDescription: "The IPL 2027 auction register features 1,220 players from 17 countries. With only 66 squad places available, competition for franchises' attention will be intense.",
+    category: "Daily Sports Editorial",
+    readTime: "2 Min Read",
+    publishedDate: "26 November 2026",
+    isoDate: "2026-11-26T00:00:00.000Z",
+    author: "RAMJI247 IPL Editorial Desk",
+    heroImage: '/images/blog/ramji247ipl-com-26-nov-2026.webp',
+    heroImageAlt: "Franchise officials reviewing player information at a cricket auction table",
+    heroImageCaption: "A large player pool will compete for a limited number of available IPL 2027 squad places.",
+    heroImageWidth: 550,
+    heroImageHeight: 455,
+    summary: "The TATA IPL 2027 Player Auction register lists 1,220 players from 17 countries competing for a maximum of 66 open squad spots (including 25 overseas slots) ahead of the December 16 auction in Goa.",
+    tableOfContents: [
+      { id: "headline-1220", label: "The headline number is 1,220" },
+      { id: "overseas-registrations", label: "Where overseas registrations stand" },
+      { id: "capped-uncapped", label: "Capped and uncapped players" },
+      { id: "dates-to-remember", label: "Dates to remember" },
+      { id: "takeaway", label: "The takeaway" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <section id="headline-1220" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          The headline number is 1,220
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">The official register for the TATA IPL 2027 Player Auction features 1,220 players from 17 countries: 939 Indian players and 281 overseas players.</p>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">But franchises have a maximum of 66 available squad places, including 25 overseas slots. That makes the final shortlist far more important than the initial registration number.</p>
+      </section>
+      <section id="overseas-registrations" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Where overseas registrations stand
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">Australia leads the overseas list with 53 players, followed by South Africa with 40 and the West Indies with 36. New Zealand has 25 registrations and Afghanistan 23.</p>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">The register also includes 13 players from the USA, 10 each from the UAE and Nepal, and two from Japan.</p>
+      </section>
+      <section id="capped-uncapped" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Capped and uncapped players
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">The register contains 184 capped players, 994 uncapped players and 42 players from Associate Nations. Among the uncapped group, 925 are Indians, including 127 who have featured in previous IPL seasons.</p>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">Registration does not guarantee a place in the final auction list. Franchises will narrow the pool as they assess squad balance and role requirements.</p>
+      </section>
+      <section id="dates-to-remember" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Dates to remember
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">The final auction list and player sets are scheduled for release on 4 December 2026. The auction is scheduled for 16 December in Goa.</p>
+      </section>
+      <section id="takeaway" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          The takeaway
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">With 1,220 names chasing 66 places, the IPL 2027 auction is shaping up as a highly competitive exercise. The next key update is the final shortlist.</p>
+      </section>
+
+      <section id="sources" class="mb-8">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Sources
+        </h2>
+        <ul class="list-disc pl-6 text-slate-300 space-y-2">
+          <li>IPL official media advisory, 25 November 2026: <a href="https://www.iplt20.com/news/article/1-220-players-feature-on-auction-register-for-tata-ipl-2027-player-auction" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline">iplt20.com</a></li>
+        </ul>
+        <p class="text-xs text-slate-400 italic mt-6 pt-4 border-t border-slate-800">
+          Editorial note: Prepared using the sources listed and information available on 26 November 2026.
+        </p>
+      </section>
+    `
+  },
   {
     slug: 'ipl-2027-auction-register-1220-players-66-slots',
     title: 'IPL 2027 Auction Register: 1,220 Players, 66 Slots and 17 Countries — The Numbers Explained',
@@ -289,7 +717,7 @@ export const RAMJI4_BLOG_POSTS: BlogPost[] = [
           </div>
         </div>
         <div class="my-8 rounded-2xl overflow-hidden border border-slate-800 bg-slate-950 p-4">
-          <img src="/images/blog/ipl-impact-player-rule-substitution-flow.svg" alt="IPL Impact Player Substitution Flow Architecture" class="w-full h-auto rounded-lg" />
+          <img src="/images/blog/ipl-impact-player-rule-substitution-flow.svg" alt="IPL Impact Player Substitution Flow Architecture" class="w-full h-auto rounded-lg" width="800" height="450" loading="lazy" decoding="async" />
           <p class="text-xs text-slate-400 text-center mt-3 font-mono">Figure 1: Complete decision-tree flow governing IPL Impact Player substitution triggers and overseas eligibility checks.</p>
         </div>
       </section>
@@ -322,7 +750,7 @@ export const RAMJI4_BLOG_POSTS: BlogPost[] = [
           The numerical evidence surrounding team totals before and after the rule\'s implementation is staggering. Total scores exceeding 200 runs were once reserved for exceptional batting exhibitions on flat surfaces. Under the Impact Player paradigm, a 200-run total transitioned from a match-winning score into a median benchmark.
         </p>
         <div class="my-8 rounded-2xl overflow-hidden border border-slate-800 bg-slate-950 p-4">
-          <img src="/images/blog/200-plus-totals-year-over-year.svg" alt="IPL 200+ Totals Frequency Year over Year" class="w-full h-auto rounded-lg" />
+          <img src="/images/blog/200-plus-totals-year-over-year.svg" alt="IPL 200+ Totals Frequency Year over Year" class="w-full h-auto rounded-lg" width="800" height="450" loading="lazy" decoding="async" />
           <p class="text-xs text-slate-400 text-center mt-3 font-mono">Figure 2: Historical distribution of 200+ team totals in the IPL, highlighting the exponential surge after Rule 1.2 enactment.</p>
         </div>
         <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-6">
@@ -339,7 +767,7 @@ export const RAMJI4_BLOG_POSTS: BlogPost[] = [
           The scoring explosion is not distributed evenly across all 20 overs. Detailed phase-by-phase tracking reveals that strike rates in the Powerplay (Overs 1-6) and Death Overs (Overs 16-20) experienced exponential inflation.
         </p>
         <div class="my-8 rounded-2xl overflow-hidden border border-slate-800 bg-slate-950 p-4">
-          <img src="/images/blog/strike-rate-inflation-by-phase.svg" alt="T20 Strike Rate Inflation by Phase Comparison" class="w-full h-auto rounded-lg" />
+          <img src="/images/blog/strike-rate-inflation-by-phase.svg" alt="T20 Strike Rate Inflation by Phase Comparison" class="w-full h-auto rounded-lg" width="800" height="450" loading="lazy" decoding="async" />
           <p class="text-xs text-slate-400 text-center mt-3 font-mono">Figure 3: Phase-by-phase batting strike rates comparing the traditional 11-player format versus the modern Impact Player era.</p>
         </div>
         <div class="overflow-x-auto my-6">
@@ -470,7 +898,7 @@ export const RAMJI4_BLOG_POSTS: BlogPost[] = [
           Every incremental crore spent on a marquee batsman directly reduces the capital available to secure vital middle-tier specialists and bench insurance. Championship rosters are consistently constructed not by winning bidding wars for every superstar, but by optimizing the price-per-win contribution across all 25 squad members.
         </p>
         <div class="my-8 rounded-2xl overflow-hidden border border-slate-800 bg-slate-950 p-4">
-          <img src="/images/blog/auction-purse-allocation-pie.svg" alt="Auction Purse Allocation Model" class="w-full h-auto rounded-lg" />
+          <img src="/images/blog/auction-purse-allocation-pie.svg" alt="Auction Purse Allocation Model" class="w-full h-auto rounded-lg" width="800" height="450" loading="lazy" decoding="async" />
           <p class="text-xs text-slate-400 text-center mt-3 font-mono">Figure 1: Recommended franchise purse distribution across Core XI, Specialist Complement, and Bench Development tiers.</p>
         </div>
       </section>
@@ -498,7 +926,7 @@ export const RAMJI4_BLOG_POSTS: BlogPost[] = [
           </div>
         </div>
         <div class="my-8 rounded-2xl overflow-hidden border border-slate-800 bg-slate-950 p-4">
-          <img src="/images/blog/retention-vs-market-price-roi.svg" alt="Retention vs Market Price Valuation ROI" class="w-full h-auto rounded-lg" />
+          <img src="/images/blog/retention-vs-market-price-roi.svg" alt="Retention vs Market Price Valuation ROI" class="w-full h-auto rounded-lg" width="800" height="450" loading="lazy" decoding="async" />
           <p class="text-xs text-slate-400 text-center mt-3 font-mono">Figure 2: Empirical analysis comparing pre-auction retention deduction valuations against realized open-market acquisition prices.</p>
         </div>
       </section>
@@ -564,7 +992,7 @@ export const RAMJI4_BLOG_POSTS: BlogPost[] = [
           A successful tournament campaign spans 14 to 17 high-intensity fixtures across heat, humidity, and extensive travel. Injuries and loss of form are inevitable. Roster construction must feature 1:1 structural redundancy across all core roles.
         </p>
         <div class="my-8 rounded-2xl overflow-hidden border border-slate-800 bg-slate-950 p-4">
-          <img src="/images/blog/squad-balance-pyramid.svg" alt="T20 Squad Balance Architecture Pyramid" class="w-full h-auto rounded-lg" />
+          <img src="/images/blog/squad-balance-pyramid.svg" alt="T20 Squad Balance Architecture Pyramid" class="w-full h-auto rounded-lg" width="800" height="450" loading="lazy" decoding="async" />
           <p class="text-xs text-slate-400 text-center mt-3 font-mono">Figure 3: Hierarchical squad structure illustrating skill redundancy across batting, pace, spin, and specialized roles.</p>
         </div>
       </section>
