@@ -1,8 +1,16 @@
 import { MetadataRoute } from 'next';
+import { RAMJI4_BLOG_POSTS } from './blog/blog-data';
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = 'https://ramji247ipl.com';
   const currentDate = new Date().toISOString();
+
+  const blogRoutes: MetadataRoute.Sitemap = RAMJI4_BLOG_POSTS.map((post) => ({
+    url: `${baseUrl}/blog/${post.slug}`,
+    lastModified: currentDate,
+    changeFrequency: 'weekly',
+    priority: 0.8,
+  }));
 
   return [
     {
@@ -29,24 +37,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: 'daily',
       priority: 0.9,
     },
-    {
-      url: `${baseUrl}/blog/ipl-2027-retentions-184-players-auction-purse`,
-      lastModified: currentDate,
-      changeFrequency: 'weekly',
-      priority: 0.8,
-    },
-    {
-      url: `${baseUrl}/blog/ipl-impact-player-rule-tactical-evolution-and-team-strategies`,
-      lastModified: currentDate,
-      changeFrequency: 'weekly',
-      priority: 0.8,
-    },
-    {
-      url: `${baseUrl}/blog/mega-auction-dynamics-and-t20-squad-construction-analytics`,
-      lastModified: currentDate,
-      changeFrequency: 'weekly',
-      priority: 0.8,
-    },
+    ...blogRoutes,
     {
       url: `${baseUrl}/promotions`,
       lastModified: currentDate,

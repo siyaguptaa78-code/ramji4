@@ -20,6 +20,109 @@ export interface BlogPost {
 
 export const RAMJI4_BLOG_POSTS: BlogPost[] = [
   {
+    slug: 'ipl-2027-auction-register-1220-players-66-slots',
+    title: 'IPL 2027 Auction Register: 1,220 Players, 66 Slots and 17 Countries — The Numbers Explained',
+    shortTitle: 'IPL 2027 Auction Register: 1,220 Players & 66 Slots',
+    metaTitle: 'IPL 2027 Auction Register: 1,220 Players, 66 Slots and 17 Countries — The Numbers Explained',
+    metaDescription: 'The official IPL 2027 auction register includes 1,220 players from 17 countries. Just 66 squad places remain before the December 16 auction in Goa.',
+    category: 'Daily Sports Editorial',
+    readTime: '2 Min Read',
+    publishedDate: '25 November 2026',
+    isoDate: '2026-11-25T00:00:00.000Z',
+    author: 'RAMJI247 IPL Editorial Desk',
+    heroImage: '/images/blog/ramji247ipl-com-25-nov-2026.webp',
+    heroImageAlt: 'Cricket franchise representatives studying player information at an auction table',
+    heroImageCaption: 'The IPL 2027 auction register features 1,220 players competing for a maximum of 66 available squad places.',
+    summary: 'The official IPL 2027 auction register contains 1,220 players—939 Indian and 281 overseas players from 17 countries—competing for a maximum of 66 available squad places ahead of the December 16 auction in Goa.',
+    tableOfContents: [
+      { id: 'first-big-number', label: 'The first big number: 1,220' },
+      { id: 'overseas-registrations', label: 'Where overseas registrations come from' },
+      { id: 'capped-uncapped-players', label: 'Capped and uncapped players' },
+      { id: 'dates-to-remember', label: 'Dates to remember' },
+      { id: 'the-takeaway', label: 'The takeaway' },
+      { id: 'sources', label: 'Sources' }
+    ],
+    faqs: [],
+    contentHtml: `
+      <section id="first-big-number" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          The first big number: 1,220
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">
+          The official player register for the IPL 2027 auction contains 1,220 names: 939 Indian players and 281 overseas players from 17 countries.
+        </p>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg">
+          But the number to watch is 66. With 184 players already retained or picked by franchises, a maximum of 66 squad places remain available across the ten teams.
+        </p>
+      </section>
+
+      <section id="overseas-registrations" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Where overseas registrations come from
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">
+          Australia leads with 53 players, followed by South Africa with 40 and the West Indies with 36. New Zealand has 25 registrations and Afghanistan 23.
+        </p>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg">
+          The USA has 13 registered players, while the UAE and Nepal have 10 each. Japan has two names on the register.
+        </p>
+      </section>
+
+      <section id="capped-uncapped-players" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Capped and uncapped players
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">
+          The register includes 184 capped players, 994 uncapped players and 42 players from Associate Nations. Among the uncapped group, 925 are Indian players, including 127 who have appeared in previous IPL seasons.
+        </p>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg">
+          Registration does not guarantee a place in the final auction list. Franchises will now identify the players they want considered.
+        </p>
+      </section>
+
+      <section id="dates-to-remember" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Dates to remember
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg">
+          The final auction list and player sets are scheduled for release on 4 December 2026. The IPL 2027 auction itself is scheduled for 16 December in Goa.
+        </p>
+      </section>
+
+      <section id="the-takeaway" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          The takeaway
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg">
+          The 1,220-player register is only the starting point. With 66 places available, the next major update will be the final shortlist on 4 December.
+        </p>
+      </section>
+
+      <section id="sources" class="mb-8">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Sources
+        </h2>
+        <ul class="list-disc pl-6 text-slate-300 space-y-2">
+          <li>
+            IPL official media advisory: <a href="https://www.iplt20.com/news/article/1-220-players-feature-on-auction-register-for-tata-ipl-2027-player-auction" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline">iplt20.com</a>
+          </li>
+          <li>
+            Indian Express: <a href="https://indianexpress.com/article/sports/cricket/13-players-from-the-usa-10-from-the-uae-and-nepal-each-and-2-from-japan-are-among-1220-registered-for-ipl-auction-10977699/" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline">indianexpress.com</a>
+          </li>
+        </ul>
+        <p class="text-xs text-slate-400 italic mt-6 pt-4 border-t border-slate-800">
+          Editorial note: Prepared from the sources listed and information available on 25 November 2026.
+        </p>
+      </section>
+    `
+  },
+  {
     slug: 'ipl-2027-retentions-184-players-auction-purse',
     title: 'IPL 2027 Retentions: 184 Players Stay as Franchises Prepare for December Auction',
     shortTitle: 'IPL 2027 Retentions & Auction Purse',
