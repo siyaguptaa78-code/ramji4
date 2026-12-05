@@ -22,6 +22,170 @@ export interface BlogPost {
 
 export const RAMJI4_BLOG_POSTS: BlogPost[] = [
   {
+    slug: 'ipl-2027-auction-warner-bairstow-conway-gurbaz-excluded',
+    title: "IPL 2027 Auction Shock: Warner, Bairstow, Conway and Gurbaz Miss the Final 282",
+    shortTitle: "Warner, Bairstow, Conway & Gurbaz Miss IPL Final 282",
+    metaTitle: "IPL 2027 Auction Shock: Warner, Bairstow, Conway and Gurbaz Miss the Final 282",
+    metaDescription: "Four well-known overseas openers are absent from the IPL 2027 auction shortlist. The final pool has 282 players competing for 66 squad places.",
+    category: "IPL Auction Brief",
+    readTime: "2–3 Min Read",
+    publishedDate: "4 December 2026",
+    isoDate: "2026-12-04T00:00:00+05:30",
+    author: "RAMJI247 IPL Editorial Desk",
+    heroImage: '/images/blog/ramji247ipl-com-04-dec-2026.webp',
+    heroImageAlt: "Illustrative cricket auction stage with an auctioneer and franchise representatives",
+    heroImageCaption: "The IPL auction shortlist is set, and several high-profile overseas names are missing.",
+    heroImageWidth: 425,
+    heroImageHeight: 724,
+    summary: "David Warner, Jonny Bairstow, Devon Conway, and Rahmanullah Gurbaz all registered at the top base price but missed the final 282-player IPL 2027 auction shortlist ahead of bidding on 16 December in Goa.",
+    tableOfContents: [
+      { id: "story-20s", label: "The story in 20 seconds" },
+      { id: "why-omissions-stand-out", label: "Why the omissions stand out" },
+      { id: "smaller-pool", label: "A smaller pool, sharper decisions" },
+      { id: "what-it-means", label: "What it means for teams" },
+      { id: "takeaway", label: "The takeaway" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <section id="story-20s" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          The story in 20 seconds
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">The IPL 2027 auction shortlist has produced a surprise before the bidding even begins. David Warner, Jonny Bairstow, Devon Conway and Rahmanullah Gurbaz registered at the top base price, but none made the final 282-player pool.</p>
+        <ul class="list-disc pl-6 text-slate-300 space-y-2">
+          <li>The original register of 1,220 names has been reduced to 282.</li>
+          <li>The final pool contains 208 Indian and 74 overseas players.</li>
+          <li>Only 66 squad places remain across the 10 franchises, including 25 overseas slots.</li>
+          <li>The auction is scheduled for 16 December in Goa.</li>
+        </ul>
+      </section>
+      <section id="why-omissions-stand-out" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Why the omissions stand out
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">All four players have experience in major T20 leagues, so their absence will attract attention. But registration does not guarantee a place in the final auction list: franchises help determine which names remain in the pool.</p>
+      </section>
+      <section id="smaller-pool" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          A smaller pool, sharper decisions
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">With only 66 vacancies, teams must balance role requirements, budgets and overseas limits. The 282-player list includes 196 uncapped Indian players, making domestic talent a major part of the auction story.</p>
+      </section>
+      <section id="what-it-means" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          What it means for teams
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">Franchises looking for an overseas opener will need to assess the remaining options carefully. The final list also means some familiar names will not get an opportunity to be bought this time.</p>
+      </section>
+      <section id="takeaway" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          The takeaway
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">The auction is not only about who gets picked. The names left out reveal how competitive and selective the franchise market has become.</p>
+      </section>
+
+      <section id="sources" class="mb-8">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Sources
+        </h2>
+        <ul class="list-disc pl-6 text-slate-300 space-y-2">
+          <li>SportsAdda – Four overseas openers absent from final list: <a href="https://www.sportsadda.asia/cricket/news/warner-bairstow-conway-and-gurbaz-registered-at-rs-2-crore-and-none-of-them-is-in-the-282-player-ipl-auction/" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline">sportsadda.asia</a></li>
+          <li>Indian Express – Full 282-player auction list: <a href="https://indianexpress.com/article/sports/cricket/ipl-auction-2027-full-list-of-players-indians-overseas-2-crore-base-price-december-16-goa-10990529/" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline">indianexpress.com</a></li>
+          <li>Official IPL auction player list: <a href="https://www.iplt20.com/auction/2027/to-be-auctioned" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline">iplt20.com</a></li>
+        </ul>
+        <p class="text-xs text-slate-400 italic mt-6 pt-4 border-t border-slate-800">
+          Image note: AI-generated illustrative visual, not a documentary photograph of the named players or match. Prepared on 4 December 2026.
+        </p>
+      </section>
+    `
+  },
+  {
+    slug: 'ipl-2027-final-auction-player-list-december-3-goa',
+    title: "IPL 2027 Auction List: Final Player Pool Due December 4",
+    shortTitle: "IPL 2027 Final Player Pool Due Dec 4",
+    metaTitle: "IPL 2027 Auction List: Final Player Pool Due December 4",
+    metaDescription: "The IPL 2027 auction shortlist is due to be released on December 3. Here are the confirmed auction dates, squad vacancies and key numbers.",
+    category: "IPL Auction Update",
+    readTime: "2 Min Read",
+    publishedDate: "3 December 2026",
+    isoDate: "2026-12-03T00:00:00+05:30",
+    author: "RAMJI247 IPL Editorial Desk",
+    heroImage: '/images/blog/ramji247ipl-com-03-dec-2026.webp',
+    heroImageAlt: "Indian Premier League auction stage prepared for franchise bidding",
+    heroImageCaption: "Illustrative photograph of a professional cricket auction event.",
+    heroImageWidth: 546,
+    heroImageHeight: 455,
+    summary: "Ahead of the 16 December TATA IPL 2027 mini-auction at ITC Grand Goa, the final shortlisted player pool and sets were scheduled for release on 4 December as ten franchises prepare to fill 66 squad vacancies.",
+    tableOfContents: [
+      { id: "quick-read", label: "Quick read" },
+      { id: "next-checkpoint", label: "The final list is the next big checkpoint" },
+      { id: "sixty-six-places", label: "66 places across ten teams" },
+      { id: "goa-hosts", label: "Goa hosts the bidding on 16 December" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <section id="quick-read" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Quick read
+        </h2>
+        <ul class="list-disc pl-6 text-slate-300 space-y-2">
+          <li>The final auction list and player sets are scheduled for Friday, 4 December.</li>
+          <li>The mini-auction takes place on 16 December in Goa.</li>
+          <li>The initial register had 1,220 names; 66 squad places are available.</li>
+          <li>There are 25 overseas slots across ten franchises.</li>
+        </ul>
+      </section>
+      <section id="next-checkpoint" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          The final list is the next big checkpoint
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">The IPL 2027 mini-auction is moving into its final preparation phase. The final auction list, including player sets, is scheduled for Friday, 4 December.</p>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">The initial register featured 1,220 players: 939 Indians and 281 overseas players. That was only the starting pool. The final list will show which names made it through franchise shortlisting.</p>
+      </section>
+      <section id="sixty-six-places" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          66 places across ten teams
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">The ten franchises have 66 squad vacancies to fill, including 25 overseas slots. A total of 184 players were already retained or picked before the auction.</p>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">Bidding strategy will be about filling specific gaps. A franchise may prioritise a fast bowler, overseas finisher, backup wicketkeeper or all-rounder rather than simply chasing the biggest name.</p>
+      </section>
+      <section id="goa-hosts" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Goa hosts the bidding on 16 December
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">The auction is scheduled for 16 December 2026 at ITC Grand Goa, with bidding set to begin at 11:00 am IST, according to the official IPL auction page.</p>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">Once the final list is published, fans can assess which players are genuinely available. Do not treat every name in the original register as a confirmed entrant.</p>
+      </section>
+
+      <section id="sources" class="mb-8">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Sources
+        </h2>
+        <ul class="list-disc pl-6 text-slate-300 space-y-2">
+          <li>Official IPL auction register: <a href="https://www.iplt20.com/news/article/1-220-players-feature-on-auction-register-for-tata-ipl-2027-player-auction" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline">iplt20.com (Register)</a></li>
+          <li>Official IPL 2027 auction page: <a href="https://www.iplt20.com/auction/2027/to-be-auctioned" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline">iplt20.com (Auction)</a></li>
+          <li>Business Standard – auction details: <a href="https://www.business-standard.com/cricket/ipl/ipl-2027-auction-1220-players-66-slots-ben-stokes-goa-126112500477_1.html" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline">business-standard.com</a></li>
+        </ul>
+        <p class="text-xs text-slate-400 italic mt-6 pt-4 border-t border-slate-800">
+          Editorial note: Independent factual IPL coverage prepared on 3 December 2026.
+        </p>
+      </section>
+    `
+  },
+  {
     slug: 'r-ashwin-ipl-pay-model-marco-jansen-debate-december-2026',
     title: "R Ashwin Defends IPL Pay Model as Marco Jansen's Exit Sparks a Bigger Debate",
     shortTitle: "R Ashwin Defends IPL Pay Model",
