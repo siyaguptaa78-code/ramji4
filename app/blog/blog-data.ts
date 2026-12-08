@@ -22,6 +22,407 @@ export interface BlogPost {
 
 export const RAMJI4_BLOG_POSTS: BlogPost[] = [
   {
+    slug: 'anantjeet-naruka-raiza-dhillon-skeet-gold-69th-nationals-2026',
+    title: "Anantjeet Naruka and Raiza Dhillon Strike Skeet Gold",
+    shortTitle: "Anantjeet Naruka and Raiza Dhillon Strike Skeet Gold",
+    metaTitle: "Anantjeet Naruka and Raiza Dhillon Win Skeet Gold at 69th Nationals",
+    metaDescription: "Anantjeet Naruka won men’s skeet gold with 36 at the 69th National Shooting Championships, while Haryana’s Raiza Dhillon took the women’s title.",
+    category: "Shooting",
+    readTime: '3 Min Read',
+    publishedDate: "7 December 2026",
+    isoDate: "2026-12-07T00:00:00+05:30",
+    author: "RAMJI247 IPL Editorial Desk",
+    heroImage: '/images/blog/ramji247ipl-com-07-dec-2026.webp',
+    heroImageAlt: "Skeet shooter aiming at a clay target during a national shooting competition; illustrative image.",
+    heroImageCaption: "Illustrative AI-generated sports image; not an official event photograph.",
+    heroImageWidth: 434,
+    heroImageHeight: 724,
+    summary: "at 69th Nationals Naruka edged the men’s final by one target, while Haryana’s Raiza Dhillon won the women’s title after a tight finish in New Delhi.",
+    tableOfContents: [
+      { id: "the-story", label: "The Story" },
+      { id: "mens-final-one-target-made-the-difference", label: "Men’s Final: One Target Made the Difference" },
+      { id: "raiza-dhillon-wins-the-womens-title", label: "Raiza Dhillon Wins the Women’s Title" },
+      { id: "team-events-also-delivered", label: "Team Events Also Delivered" },
+      { id: "why-nationals-matter", label: "Why Nationals Matter" },
+      { id: "the-takeaway", label: "The Takeaway" },
+      { id: "the-quick-take", label: "The Quick Take" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <section id="the-story" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          The Story
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">The 69th National Shooting Championship delivered two standout skeet performances in New Delhi. Rajasthan’s Anantjeet Singh Naruka won the men’s individual title, while Haryana’s Raiza Dhillon took the women’s gold at the Dr Karni Singh Shooting Ranges on 6 December.</p>
+      </section>
+      <section id="mens-final-one-target-made-the-difference" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Men’s Final: One Target Made the Difference
+        </h2>
+        <ul class="list-disc pl-6 text-slate-300 space-y-2">
+          <li>Anantjeet Naruka scored 36 in the final to take gold.</li>
+          <li>Punjab’s Gurjoat Singh finished second with 35.</li>
+          <li>Sukhbir Singh Harika claimed bronze with 28.</li>
+          <li>Naruka had qualified fifth before producing the winning final round.</li>
+        </ul>
+      </section>
+      <section id="raiza-dhillon-wins-the-womens-title" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Raiza Dhillon Wins the Women’s Title
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">Raiza scored 33 in the women’s final. Rajasthan’s Yashasvi Rathore also finished on 33, but Dhillon took gold on the final ranking. Uttar Pradesh’s Areeba Khan secured bronze with 28.</p>
+      </section>
+      <section id="team-events-also-delivered" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Team Events Also Delivered
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">Punjab won the men’s team title with 359 points, ahead of Rajasthan on 355 and Uttar Pradesh on 346. Rajasthan topped the women’s team event, with Punjab and Madhya Pradesh next.</p>
+      </section>
+      <section id="why-nationals-matter" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Why Nationals Matter
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">The championship gives shooters a high-level domestic test under NRAI and ISSF rules. Close finals like these also show how small differences in concentration and execution can decide a medal.</p>
+      </section>
+      <section id="the-takeaway" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          The Takeaway
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">Naruka’s climb from fifth in qualification to the top of the podium was a headline moment. Dhillon’s women’s title added another strong result for Haryana in the national competition.</p>
+      </section>
+      <section id="the-quick-take" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          The Quick Take
+        </h2>
+        <ul class="list-disc pl-6 text-slate-300 space-y-2">
+          <li>Men’s gold: Anantjeet Singh Naruka (36)</li>
+          <li>Men’s silver: Gurjoat Singh (35)</li>
+          <li>Women’s gold: Raiza Dhillon (33)</li>
+          <li>Punjab: Men’s team gold</li>
+        </ul>
+      </section>
+
+      <section id="sources" class="mb-8">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Sources
+        </h2>
+        <ul class="list-disc pl-6 text-slate-300 space-y-2">
+          <li>RevSportz – Anantjeet Naruka and Raiza Dhillon strike individual skeet gold: <a href="https://revsportz.in/anantjeet-singh-naruka-raiza-dhillon-strike-individual-skeet-gold-at-69th-nscc/" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline">revsportz.in</a></li>
+          <li>IANS – Anantjeet Naruka wins men’s skeet gold at 69th NSCC Individual and team results are based on reports published on 6 December 2026. Final scores are reproduced as reported by the cited sources.: <a href="https://www.thehawk.in/news/sports/cricket/anantjeet-naruka-wins-mens-skeet-gold-at-nscc-punjabs-gurjoat-singh-sukhbir-harika-complete-podium" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline">thehawk.in</a></li>
+        </ul>
+        <p class="text-xs text-slate-400 italic mt-6 pt-4 border-t border-slate-800">
+          Editorial note: This article is a concise sports-news explainer. Update it only when a verified official result or new development is available.
+        </p>
+      </section>
+    `
+  },
+  {
+    slug: 'isharani-baruah-wins-guwahati-masters-2026',
+    title: "Isharani Baruah Wins Maiden BWF Super 100 Crown on Home Soil",
+    shortTitle: "Isharani Baruah Wins Maiden BWF Super 100 Crown on Home Soil",
+    metaTitle: "Isharani Baruah Wins Guwahati Masters 2026: Final Score and Highlights",
+    metaDescription: "Isharani Baruah beat top seed Tanvi Sharma 21-15, 21-12 to win her maiden BWF Super 100 title at the Guwahati Masters on December 6.",
+    category: "Badminton",
+    readTime: '3 Min Read',
+    publishedDate: "6 December 2026",
+    isoDate: "2026-12-06T14:00:00+05:30",
+    author: "RAMJI247 IPL Editorial Desk",
+    heroImage: '/images/blog/ramji247ipl-com-06-dec-2026-b.webp',
+    heroImageAlt: "Two badminton players competing in a fast rally on an indoor court; illustrative sports image.",
+    heroImageCaption: "Illustrative AI-generated sports image; not an official event photograph.",
+    heroImageWidth: 435,
+    heroImageHeight: 724,
+    summary: "The Assam shuttler beat top seed Tanvi Sharma in straight games at the Guwahati Masters. A home crowd, a confident finish and a long-awaited breakthrough made the final special.",
+    tableOfContents: [
+      { id: "the-story", label: "The Story" },
+      { id: "the-final-score", label: "The Final Score" },
+      { id: "the-momentum-shift", label: "The Momentum Shift" },
+      { id: "a-breakthrough-after-two-final-losses", label: "A Breakthrough After Two Final Losses" },
+      { id: "tanvis-run-still-matters", label: "Tanvi’s Run Still Matters" },
+      { id: "another-indian-final-result", label: "Another Indian Final Result" },
+      { id: "the-quick-take", label: "The Quick Take" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <section id="the-story" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          The Story
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">A home tournament can bring extra pressure. Isharani Baruah turned it into an advantage. The 22-year-old from Dibrugarh defeated fellow Indian Tanvi Sharma 21–15, 21–12 in the women’s singles final of the Guwahati Masters on December 6, earning her maiden BWF Super 100 title in front of the home crowd.</p>
+      </section>
+      <section id="the-final-score" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          The Final Score
+        </h2>
+        <ul class="list-disc pl-6 text-slate-300 space-y-2">
+          <li>Isharani Baruah defeated Tanvi Sharma 21–15, 21–12.</li>
+          <li>The final lasted 35 minutes.</li>
+          <li>Tanvi was the top seed; Isharani entered as the fourth seed.</li>
+          <li>It was Isharani’s third Super 100 final and her first title at this level.</li>
+        </ul>
+      </section>
+      <section id="the-momentum-shift" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          The Momentum Shift
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">The opening game stayed close through the early exchanges, but Isharani edged ahead at the interval and took control after it. In the second game, she built an early lead and kept Tanvi under pressure with sharp movement, patient defence and well-placed attacking shots.</p>
+      </section>
+      <section id="a-breakthrough-after-two-final-losses" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          A Breakthrough After Two Final Losses
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">Isharani had previously finished runner-up at the 2025 Odisha Masters and the 2026 Vietnam Open. This time, she converted another final appearance into a title. The win is a meaningful step in her progress on the BWF World Tour.</p>
+      </section>
+      <section id="tanvis-run-still-matters" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Tanvi’s Run Still Matters
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">Tanvi Sharma also reached the final after a strong week, including wins over experienced Indian opponents. It was her second consecutive runner-up finish at the Guwahati Masters, after last year’s final appearance.</p>
+      </section>
+      <section id="another-indian-final-result" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Another Indian Final Result
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">In men’s singles, Rounak Chouhan finished runner-up after losing 21–13, 21–19 to France’s Arnaud Merkle. The result gave Indian fans a home champion in women’s singles, even as the men’s title went overseas.</p>
+      </section>
+      <section id="the-quick-take" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          The Quick Take
+        </h2>
+        <ul class="list-disc pl-6 text-slate-300 space-y-2">
+          <li>Champion: Isharani Baruah</li>
+          <li>Final score: 21–15, 21–12</li>
+          <li>Opponent: Tanvi Sharma</li>
+          <li>First BWF Super 100 title</li>
+        </ul>
+      </section>
+
+      <section id="sources" class="mb-8">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Sources
+        </h2>
+        <ul class="list-disc pl-6 text-slate-300 space-y-2">
+          <li>IANS – Isharani Baruah beats Tanvi Sharma to win Guwahati Masters: <a href="https://ianslive.in/isharani-baruah-beats-tanvi-sharma-to-win-guwahati-masters--20261206190820" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline">ianslive.in</a></li>
+          <li>The Week / PTI – Isharani clinches maiden Super 100 crown Final score, duration and career context are drawn from IANS and PTI reports dated 6 December 2026. The image is illustrative, not a photograph of the final.: <a href="https://www.theweek.in/wire-updates/sports/2026/12/06/isharani-clinches-maiden-super-100-crown-rounak-signs-off-as-runner-up-at-guwahati-masters0.amp.html" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline">theweek.in</a></li>
+        </ul>
+        <p class="text-xs text-slate-400 italic mt-6 pt-4 border-t border-slate-800">
+          Editorial note: Written for sports news and general information. Verify live or changing scores against the linked official source before updating the article.
+        </p>
+      </section>
+    `
+  },
+  {
+    slug: 'ipl-2027-auction-282-players-purse-goa-december-16',
+    title: "IPL 2027 Auction: 282 Players, ₹297.95 Crore and 66 Squad Spots — The Goa Countdown Is On",
+    shortTitle: "IPL 2027 Auction: 282 Players, ₹297.95 Crore and 66 Squad",
+    metaTitle: "IPL 2027 Auction: 282 Players, Purse and Date | Ramji247 IPL",
+    metaDescription: "The IPL 2027 mini-auction is set for 16 December in Goa. See the 282-player list, ₹297.95 crore combined purse and 66 available squad spots.",
+    category: "IPL Auction Watch",
+    readTime: '3 Min Read',
+    publishedDate: "6 December 2026",
+    isoDate: "2026-12-06T09:00:00+05:30",
+    author: "RAMJI247 IPL Editorial Desk",
+    heroImage: '/images/blog/ramji247ipl-com-06-dec-2026-a.webp',
+    heroImageAlt: "Illustrative IPL trophy and auction-stage image for the IPL 2027 mini-auction preview.",
+    heroImageCaption: "Illustrative AI-generated IPL auction visual; not an official IPL photograph or auction graphic.",
+    heroImageWidth: 455,
+    heroImageHeight: 183,
+    summary: "With the final player list announced and retentions complete, the mini-auction is now the next big date on the IPL calendar. Here are the numbers that matter before franchises enter the bidding room.",
+    tableOfContents: [
+      { id: "the-story", label: "The Story" },
+      { id: "the-auction-in-30-seconds", label: "The Auction in 30 Seconds" },
+      { id: "why-the-purse-numbers-matter", label: "Why the Purse Numbers Matter" },
+      { id: "the-biggest-pool-is-not-the-same-as-the-biggest-", label: "The Biggest Pool Is Not the Same as the Biggest Need" },
+      { id: "what-fans-should-watch-on-december-16", label: "What Fans Should Watch on December 16" },
+      { id: "the-quick-take", label: "The Quick Take" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <section id="the-story" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          The Story
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">The IPL 2027 mini-auction is moving from speculation to the final countdown. The official IPL media advisory says the auction will take place at ITC Grand Goa on 16 December 2026, starting at 11:00 AM IST.</p>
+      </section>
+      <section id="the-auction-in-30-seconds" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          The Auction in 30 Seconds
+        </h2>
+        <ul class="list-disc pl-6 text-slate-300 space-y-2">
+          <li>282 players are included in the final auction list.</li>
+          <li>The player pool includes 12 capped Indian players, 64 capped overseas players, 196 uncapped Indian players and 10 uncapped overseas players.</li>
+          <li>Across the 10 franchises, 184 players have been retained, including 55 overseas players.</li>
+          <li>Teams have a combined ₹297.95 crore remaining and 66 squad places to fill, including 25 overseas slots.</li>
+        </ul>
+      </section>
+      <section id="why-the-purse-numbers-matter" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Why the Purse Numbers Matter
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">A mini-auction is about targeted fixes, not rebuilding every squad from zero. Teams will look at role gaps, backup options, overseas balance and the amount they can spend without weakening the core they have already retained. The remaining purse gives a quick picture of which franchises have more room to manoeuvre.</p>
+      </section>
+      <section id="the-biggest-pool-is-not-the-same-as-the-biggest-" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          The Biggest Pool Is Not the Same as the Biggest Need
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">A long auction list does not mean every player will attract a bidding contest. Franchises usually build shortlists around specific roles: a powerplay bowler, a middle-overs spinner, a finisher, a reserve wicketkeeper or an overseas all-rounder. A player’s fit can matter as much as reputation.</p>
+      </section>
+      <section id="what-fans-should-watch-on-december-16" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          What Fans Should Watch on December 16
+        </h2>
+        <ul class="list-disc pl-6 text-slate-300 space-y-2">
+          <li>Which teams use their purse early and which wait for later player sets.</li>
+          <li>Whether uncapped Indian players attract strong interest.</li>
+          <li>How franchises balance overseas slots with specialist roles.</li>
+          <li>Which gaps remain after the auction and may shape team combinations.</li>
+        </ul>
+      </section>
+      <section id="the-quick-take" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          The Quick Take
+        </h2>
+        <ul class="list-disc pl-6 text-slate-300 space-y-2">
+          <li>Auction: 16 December 2026, 11:00 AM IST, ITC Grand Goa</li>
+          <li>282 players in the final list</li>
+          <li>₹297.95 crore combined purse and 66 available squad places</li>
+        </ul>
+      </section>
+
+      <section id="sources" class="mb-8">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Sources
+        </h2>
+        <ul class="list-disc pl-6 text-slate-300 space-y-2">
+          <li>Official IPL – TATA IPL 2027 Player Retentions announced, 18 November 2026: <a href="https://www.iplt20.com/news/article/tata-ipl-2027-player-retentions-announced" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline">iplt20.com</a></li>
+          <li>The Indian Express – IPL 2027 auction: Full list of 282 players, 3 December 2026 auction outcomes may change; update this article after the auction.: <a href="https://indianexpress.com/about/ipl-auction/" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline">indianexpress.com</a></li>
+        </ul>
+        <p class="text-xs text-slate-400 italic mt-6 pt-4 border-t border-slate-800">
+          Editorial note: Auction pool and retention figures are drawn from the cited reports. Player availability, trades and This is an informational IPL news article. It does not provide betting or wagering advice.
+        </p>
+      </section>
+    `
+  },
+  {
+    slug: 'ipl-2027-auction-282-player-final-list-breakdown',
+    title: "282 Players, 10 Franchises, One Auction: What the IPL 2027 Shortlist Tells Us",
+    shortTitle: "282 Players, 10 Franchises, One Auction: What the IPL",
+    metaTitle: "282 Players, 10 Franchises, One Auction: What the IPL 2027 Shortlist Tells Us",
+    metaDescription: "The final IPL 2027 auction list features 282 players, including 208 Indians and 74 overseas names. Here are the numbers and key angles to follow.",
+    category: "IPL 2027 — Auction Watch",
+    readTime: '3 Min Read',
+    publishedDate: "5 December 2026",
+    isoDate: "2026-12-05T00:00:00+05:30",
+    author: "RAMJI247 IPL Editorial Desk",
+    heroImage: '/images/blog/ramji247ipl-com-05-dec-2026.webp',
+    heroImageAlt: "Archival photograph of Cameron Green at the IPL 2026 auction stage.",
+    heroImageCaption: "Lokmat.com editorial photograph from the 2026 IPL auction; archival auction image, not the 2027 event.",
+    heroImageWidth: 1200,
+    heroImageHeight: 630,
+    summary: "The final IPL 2027 auction list features 282 players, including 208 Indians and 74 overseas names. Here are the numbers and key angles to follow.",
+    tableOfContents: [
+      { id: "the-story", label: "The story" },
+      { id: "the-main-points", label: "The main points" },
+      { id: "why-the-numbers-matter", label: "Why the numbers matter" },
+      { id: "the-real-auction-puzzle-is-squad-balance", label: "The real auction puzzle is squad balance" },
+      { id: "what-fans-should-track-before-auction-day", label: "What fans should track before auction day" },
+      { id: "the-takeaway", label: "The takeaway" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <section id="the-story" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          The story
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">An auction is not won by collecting the biggest names. It is won by finding the right fit before the paddle goes up.</p>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">The final IPL 2027 auction list contains 282 players. The auction is scheduled for 16 December in Goa, giving all ten franchises a short window to finalise their priorities.</p>
+      </section>
+      <section id="the-main-points" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          The main points
+        </h2>
+        <ul class="list-disc pl-6 text-slate-300 space-y-2">
+          <li>282 players are on the final auction list.</li>
+          <li>The pool includes 208 Indian players and 74 overseas players.</li>
+          <li>The group includes 12 capped Indian players, 64 capped overseas players, 196 uncapped Indians and 10 uncapped overseas players.</li>
+          <li>The auction is scheduled for 16 December 2026 at 11:00 AM IST in Goa.</li>
+        </ul>
+      </section>
+      <section id="why-the-numbers-matter" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Why the numbers matter
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">The 208 Indian names make the domestic pool the largest part of the list. For franchises, uncapped players can offer role flexibility and long-term value, while capped overseas players may bring experience in specialist roles.</p>
+      </section>
+      <section id="the-real-auction-puzzle-is-squad-balance" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          The real auction puzzle is squad balance
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">A team may need a death bowler, a powerplay hitter, a backup wicketkeeper or an Indian middle-order option. The best buy is not automatically the most famous player; it is the player who fills a clear gap without breaking the team’s remaining budget.</p>
+      </section>
+      <section id="what-fans-should-track-before-auction-day" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          What fans should track before auction day
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">Watch the reserve prices, overseas slots and each franchise’s remaining purse. Also separate confirmed auction-list information from mock-auction predictions. A player appearing on the list does not mean a franchise is certain to bid for him.</p>
+      </section>
+      <section id="the-takeaway" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          The takeaway
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">The 282-player list gives fans a clearer picture of the available market, but the biggest story will be how teams solve specific squad problems. Auction-day decisions, not shortlist size, will decide who leaves Goa with the strongest balance.</p>
+      </section>
+
+      <section id="sources" class="mb-8">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Sources
+        </h2>
+        <ul class="list-disc pl-6 text-slate-300 space-y-2">
+          <li>The Indian Express – IPL Auction 2027: full list of 282 players, 5 December 2026: <a href="https://indianexpress.com/article/sports/cricket/ipl-auction-2027-full-list-of-players-indians-overseas-2-crore-base-price-december-16-goa-10990529/" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline">indianexpress.com</a></li>
+          <li>Official IPL 2027 auction page – date, venue and franchise purse information: <a href="https://www.iplt20.com/auction/2027" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline">iplt20.com</a></li>
+          <li>Official IPL 2027 auction player list (PDF): <a href="https://www.iplt20.com/cms/files/jot2qw8s50z1/1C2rzkzPKzoAooxX6DUxJ2/98f575a1549feb25c4834476" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline">iplt20.com</a></li>
+        </ul>
+        <p class="text-xs text-slate-400 italic mt-6 pt-4 border-t border-slate-800">
+          The featured photograph is an archival 2026 auction image, not a photograph of the 2027 auction. Label it clearly as an archive image.
+        </p>
+      </section>
+    `
+  },
+  {
     slug: 'ipl-2027-auction-warner-bairstow-conway-gurbaz-excluded',
     title: "IPL 2027 Auction Shock: Warner, Bairstow, Conway and Gurbaz Miss the Final 282",
     shortTitle: "Warner, Bairstow, Conway & Gurbaz Miss IPL Final 282",
