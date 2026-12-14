@@ -22,6 +22,98 @@ export interface BlogPost {
 
 export const RAMJI4_BLOG_POSTS: BlogPost[] = [
   {
+    slug: 'cricket-world-cup-qualifier-playoff-nepal-canada-wins-2026',
+    title: "Nepal and Canada Make Their Move in the Cricket World Cup Qualifier Play-Off",
+    shortTitle: "Nepal and Canada Make Their Move in the Cricket World Cup",
+    metaTitle: "Cricket World Cup Qualifier Play-Off: Nepal and Canada Win",
+    metaDescription: "Nepal beat Jersey and Canada defeated Namibia on December 12 in the ICC Cricket World Cup Qualifier Play-Off. Get the scores and qualification context.",
+    category: "International Cricket",
+    readTime: '3 Min Read',
+    publishedDate: "13 December 2026",
+    isoDate: "2026-12-13T00:00:00+05:30",
+    author: "RAMJI247 IPL Editorial Desk",
+    heroImage: '/images/blog/ramji247ipl-com-13-dec-2026.webp',
+    heroImageAlt: "Nepal cricket players celebrating together after a wicket in an international match; illustrative image.",
+    heroImageCaption: "Illustrative AI-generated cricket image; not a photograph of the specific match.",
+    heroImageWidth: 435,
+    heroImageHeight: 724,
+    summary: "Two important wins on December 12 kept the qualification race moving, with Nepal edging Jersey and Canada chasing down Namibia’s total.",
+    tableOfContents: [
+      { id: "the-story", label: "The Story" },
+      { id: "nepal-hold-their-nerve-against-jersey", label: "Nepal Hold Their Nerve Against Jersey" },
+      { id: "canada-chase-down-namibia", label: "Canada Chase Down Namibia" },
+      { id: "why-these-results-matter", label: "Why These Results Matter" },
+      { id: "the-bigger-picture", label: "The Bigger Picture" },
+      { id: "the-quick-take", label: "The Quick Take" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <section id="the-story" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          The Story
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">The ICC Cricket World Cup Qualifier Play-Off in Nepal delivered two significant results on December 12. The hosts beat Jersey by three wickets, while Canada defeated Namibia by six wickets. Both matches showed how quickly a 50-over contest can turn when the chasing side keeps its composure.</p>
+      </section>
+      <section id="nepal-hold-their-nerve-against-jersey" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Nepal Hold Their Nerve Against Jersey
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">Jersey posted 168/9 in 50 overs. Nepal reached 172/7 in 39.2 overs to win by three wickets. The result gave the home side another valuable step in a tightly watched qualification competition.</p>
+      </section>
+      <section id="canada-chase-down-namibia" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Canada Chase Down Namibia
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">Namibia made 209/6 from 50 overs, but Canada reached 211/4 in 39.5 overs and won by six wickets. The chase was built around a controlled response rather than allowing the required rate to become a late problem.</p>
+      </section>
+      <section id="why-these-results-matter" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Why These Results Matter
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">Qualifier play-offs are high-pressure tournaments because every result affects the route toward the next stage. For associate nations, strong performances in these matches can shape the wider international calendar and bring more attention to their cricket programmes.</p>
+      </section>
+      <section id="the-bigger-picture" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          The Bigger Picture
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">The competition includes teams working to strengthen their position in the global 50-over pathway. The next round of fixtures continues on December 13, with Italy facing the UAE and Uganda meeting Kuwait, followed by further matches on December 14.</p>
+      </section>
+      <section id="the-quick-take" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          The Quick Take
+        </h2>
+        <ul class="list-disc pl-6 text-slate-300 space-y-2">
+          <li>Nepal 172/7 beat Jersey 168/9 by 3 wickets</li>
+          <li>Canada 211/4 beat Namibia 209/6 by 6 wickets</li>
+          <li>Both results: 12 December 2026</li>
+          <li>Qualifier Play-Off matches continue on 13 and 14 December</li>
+        </ul>
+      </section>
+
+      <section id="sources" class="mb-8">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Sources
+        </h2>
+        <ul class="list-disc pl-6 text-slate-300 space-y-2">
+          <li>Cricbuzz – ICC Cricket World Cup Qualifier Play-Off 2026 matches and results: <a href="https://www.cricbuzz.com/cricket-series/13453/icc-cricket-world-cup-qualifier-play-off-2026/matches" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline">cricbuzz.com</a></li>
+          <li>Cricket Database – International cricket results, 12 December 2026: <a href="https://cricketdatabase.com/matches/international/2026/ball-by-ball" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline">cricketdatabase.com</a></li>
+          <li>CricketAddictor – Recent match results and scorecards Scores and margins are based on reported completed scorecards for 12 December. Qualification implications should be updated only after the official points table is checked.: <a href="https://cricketaddictor.com/livescore/recent-matches/" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline">cricketaddictor.com</a></li>
+        </ul>
+        <p class="text-xs text-slate-400 italic mt-6 pt-4 border-t border-slate-800">
+          Editorial note: Concise factual explainer prepared on 13 December 2026. Featured image is illustrative.
+        </p>
+      </section>
+    `
+  },
+  {
     slug: 'anantjeet-naruka-raiza-dhillon-skeet-gold-69th-nationals-2026',
     title: "Anantjeet Naruka and Raiza Dhillon Strike Skeet Gold",
     shortTitle: "Anantjeet Naruka and Raiza Dhillon Strike Skeet Gold",
