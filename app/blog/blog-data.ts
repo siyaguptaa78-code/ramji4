@@ -22,6 +22,102 @@ export interface BlogPost {
 
 export const RAMJI4_BLOG_POSTS: BlogPost[] = [
   {
+    slug: 'fc-goa-churchill-brothers-2-2-goa-derby-december-2026',
+    title: "Goa Derby Delivers Late Drama: FC Goa Fight Back Twice to Hold Churchill Brothers 2–2",
+    shortTitle: "Goa Derby Delivers Late Drama: FC Goa Fight Back Twice to",
+    metaTitle: "FC Goa vs Churchill Brothers 2-2: Goan Derby Match Report",
+    metaDescription: "FC Goa came from behind twice to draw 2-2 with Churchill Brothers in the first Goan derby in MG ISL history on December 13, 2026.",
+    category: "Indian Football",
+    readTime: '3 Min Read',
+    publishedDate: "14 December 2026",
+    isoDate: "2026-12-14T00:00:00+05:30",
+    author: "RAMJI247 IPL Editorial Desk",
+    heroImage: '/images/blog/ramji247ipl-com-14-dec-2026.webp',
+    heroImageAlt: "Two Indian football players contesting possession during a night match; illustrative sports image.",
+    heroImageCaption: "Illustrative AI-generated sports image; not a documentary match photograph.",
+    heroImageWidth: 435,
+    heroImageHeight: 724,
+    summary: "A lively first meeting in the Indian Super League ended level after Ronney Kharbudon’s late equaliser kept the contest alive.",
+    tableOfContents: [
+      { id: "the-story", label: "The Story" },
+      { id: "how-the-goals-came", label: "How the Goals Came" },
+      { id: "a-derby-that-stayed-open", label: "A Derby That Stayed Open" },
+      { id: "what-the-result-means", label: "What the Result Means" },
+      { id: "up-next", label: "UP Next" },
+      { id: "the-quick-take", label: "The Quick Take" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <section id="the-story" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          The Story
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">The first Goan derby in MG Indian Super League history gave fans a proper contest. Churchill Brothers led twice, but FC Goa fought back on both occasions to earn a 2–2 draw at the Pandit Jawaharlal Nehru Stadium in Margao on December 13.</p>
+      </section>
+      <section id="how-the-goals-came" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          How the Goals Came
+        </h2>
+        <ul class="list-disc pl-6 text-slate-300 space-y-2">
+          <li>Sebastián Gutiérrez put Churchill Brothers ahead in the 16th minute.</li>
+          <li>Sandesh Jhingan equalised for FC Goa in the 35th minute.</li>
+          <li>Bogdan Mandić restored Churchill’s lead in the 41st minute.</li>
+          <li>Substitute Ronney Kharbudon levelled again in the 83rd minute.</li>
+        </ul>
+      </section>
+      <section id="a-derby-that-stayed-open" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          A Derby That Stayed Open
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">FC Goa kept pushing after falling behind and finished with 26 shots, according to the league report. Churchill goalkeeper Sayad bin Abdul Kadir made important interventions as the hosts tried to protect their advantage.</p>
+      </section>
+      <section id="what-the-result-means" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          What the Result Means
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">The draw left FC Goa fifth with 15 points from nine matches, while Churchill Brothers were 10th with seven points, according to the official league report.</p>
+      </section>
+      <section id="up-next" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          UP Next
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">Churchill Brothers are scheduled to face Sporting Club Delhi on December 20. FC Goa are due to meet Mohun Bagan Super Giant on December 22.</p>
+      </section>
+      <section id="the-quick-take" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          The Quick Take
+        </h2>
+        <ul class="list-disc pl-6 text-slate-300 space-y-2">
+          <li>Final score: FC Goa 2–2 Churchill Brothers</li>
+          <li>Kharbudon equalised in the 83rd minute</li>
+          <li>FC Goa: 5th, 15 points from 9 matches</li>
+          <li>Churchill Brothers: 10th, 7 points</li>
+        </ul>
+      </section>
+
+      <section id="sources" class="mb-8">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Sources
+        </h2>
+        <ul class="list-disc pl-6 text-slate-300 space-y-2">
+          <li>Indian Super League – FC Goa fight back twice to hold Churchill Brothers in thrilling Goa derby, 13 December 2026: <a href="https://www.indiansuperleague.com/news/fc-goa-fight-back-twice-to-hold-churchill-brothers-in-thrilling-goa-derby" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline">indiansuperleague.com</a></li>
+          <li>MG ISL official highlights – Churchill Brothers SC vs FC Goa, 13 December 2026 Match events and table positions are based on the official Indian Super League match report.: <a href="https://www.youtube.com/watch?v=ADV6bKfwYCE" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline">youtube.com</a></li>
+        </ul>
+        <p class="text-xs text-slate-400 italic mt-6 pt-4 border-t border-slate-800">
+          Editorial note: Concise factual explainer prepared on 14 December 2026. Featured image is illustrative.
+        </p>
+      </section>
+    `
+  },
+  {
     slug: 'cricket-world-cup-qualifier-playoff-nepal-canada-wins-2026',
     title: "Nepal and Canada Make Their Move in the Cricket World Cup Qualifier Play-Off",
     shortTitle: "Nepal and Canada Make Their Move in the Cricket World Cup",
