@@ -22,6 +22,197 @@ export interface BlogPost {
 
 export const RAMJI4_BLOG_POSTS: BlogPost[] = [
   {
+    slug: 'veer-ahlawat-cidco-open-2026-round-one-64',
+    title: "Veer Ahlawat Opens CIDCO Open with Bogey-Free 64 to Take Early Lead",
+    shortTitle: "Veer Ahlawat Opens CIDCO Open with Bogey-Free 64 to Take",
+    metaTitle: "Veer Ahlawat Leads CIDCO Open 2026 with Seven-Under 64",
+    metaDescription: "Defending champion Veer Ahlawat shot a bogey-free 64 with two eagles to lead CIDCO Open 2026 by one stroke after round one.",
+    category: "Golf",
+    readTime: '3 Min Read',
+    publishedDate: "15 December 2026",
+    isoDate: "2026-12-15T14:00:00+05:30",
+    author: "RAMJI247 IPL Editorial Desk",
+    heroImage: '/images/blog/ramji247ipl-com-15-dec-2026-b.webp',
+    heroImageAlt: "Indian golfer completing a full swing on a green golf course; illustrative AI-generated sports image.",
+    heroImageCaption: "Illustrative AI-generated sports photograph; not an official event image.",
+    heroImageWidth: 434,
+    heroImageHeight: 362,
+    summary: "The defending champion carded two eagles and seven under par at Kharghar Valley, moving one shot clear after round one.",
+    tableOfContents: [
+      { id: "the-story", label: "The Story" },
+      { id: "the-opening-round-numbers", label: "The Opening-round Numbers" },
+      { id: "a-strong-field-at-kharghar", label: "A Strong Field at Kharghar" },
+      { id: "why-the-defending-champion-is-well-placed", label: "Why the Defending Champion Is Well Placed" },
+      { id: "what-to-watch-in-round-two", label: "What to Watch in Round Two" },
+      { id: "the-quick-take", label: "The Quick Take" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <section id="the-story" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          The Story
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">Defending champion Veer Ahlawat made a sharp start at the CIDCO Open 2026 in Navi Mumbai. The Gurugram golfer carded a bogey-free seven-under 64 at Kharghar Valley Golf Course on 15 December to take a one-shot lead after the opening round.</p>
+      </section>
+      <section id="the-opening-round-numbers" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          The Opening-round Numbers
+        </h2>
+        <ul class="list-disc pl-6 text-slate-300 space-y-2">
+          <li>Ahlawat finished at seven-under par with a 64.</li>
+          <li>He made two eagles, including a hole-out on the par-four fourth.</li>
+          <li>Rashid Khan and Khalin Joshi shared second place at six-under 65.</li>
+        </ul>
+      </section>
+      <section id="a-strong-field-at-kharghar" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          A Strong Field at Kharghar
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">The ₹1 crore event is the fourth tournament of the 2026–27 DP World Professional Golf Tour of India season. The 120-player field averaged 72.34 strokes in the first round, with 39 players finishing under par.</p>
+      </section>
+      <section id="why-the-defending-champion-is-well-placed" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Why the Defending Champion Is Well Placed
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">Ahlawat’s clean card gives him an early advantage, but three rounds remain. The course offers scoring opportunities on the par-fives and shorter par-fours, so the leaderboard can still change quickly.</p>
+      </section>
+      <section id="what-to-watch-in-round-two" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          What to Watch in Round Two
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">The focus will be on whether Ahlawat can maintain his accuracy off the tee and continue converting birdie chances. Rashid Khan and Khalin Joshi remain close enough to apply pressure.</p>
+      </section>
+      <section id="the-quick-take" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          The Quick Take
+        </h2>
+        <ul class="list-disc pl-6 text-slate-300 space-y-2">
+          <li>Leader: Veer Ahlawat</li>
+          <li>Round one: 64 (-7), bogey-free</li>
+          <li>Second place: Rashid Khan and Khalin Joshi, 65 (-6)</li>
+          <li>Prize purse: ₹1 crore</li>
+        </ul>
+      </section>
+
+      <section id="sources" class="mb-8">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Sources
+        </h2>
+        <ul class="list-disc pl-6 text-slate-300 space-y-2">
+          <li>UNI – Ahlawat fires seven-under 64 to lead CIDCO Open, 15 December 2026: <a href="https://www.uniindia.com/sports/sports-golf-cidco-open-round-one/278490" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline">uniindia.com</a></li>
+          <li>DP World PGTI – Official CIDCO Open 2026 scorecard This article reports the first-round leaderboard only. It does not describe Ahlawat as the tournament winner.: <a href="https://pgtofindia.com/tournament/820/score/00mx" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline">pgtofindia.com</a></li>
+        </ul>
+        <p class="text-xs text-slate-400 italic mt-6 pt-4 border-t border-slate-800">
+          Editorial note: This short-form sports explainer is written for quick mobile reading. Verify any later match result or official update before republishing.
+        </p>
+      </section>
+    `
+  },
+  {
+    slug: 'track-asia-cup-ii-2026-india-58-cyclists-new-delhi',
+    title: "58 Indian Cyclists Set for Track Asia Cup II as New Delhi Hosts UCI Class 1 Meet",
+    shortTitle: "58 Indian Cyclists Set for Track Asia Cup II as New Delhi",
+    metaTitle: "Track Asia Cup II 2026: 58 Indian Cyclists to Compete in New Delhi",
+    metaDescription: "Track Asia Cup II begins in New Delhi on December 16 with 58 Indian cyclists and 11 visiting nations competing for UCI ranking points.",
+    category: "Cycling",
+    readTime: '3 Min Read',
+    publishedDate: "15 December 2026",
+    isoDate: "2026-12-15T09:00:00+05:30",
+    author: "RAMJI247 IPL Editorial Desk",
+    heroImage: '/images/blog/ramji247ipl-com-15-dec-2026-a.webp',
+    heroImageAlt: "Track cyclists racing at speed around an indoor wooden velodrome; illustrative AI-generated sports image.",
+    heroImageCaption: "Illustrative AI-generated sports photograph; not an official event image.",
+    heroImageWidth: 435,
+    heroImageHeight: 362,
+    summary: "The three-day event brings 11 visiting nations to the upgraded IG Sports Complex velodrome, with valuable ranking points on offer.",
+    tableOfContents: [
+      { id: "the-story", label: "The Story" },
+      { id: "a-big-international-field", label: "A Big International Field" },
+      { id: "events-on-the-programme", label: "Events on the Programme" },
+      { id: "why-the-home-track-matters", label: "Why the Home Track Matters" },
+      { id: "the-road-ahead", label: "The Road Ahead" },
+      { id: "the-quick-take", label: "The Quick Take" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <section id="the-story" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          The Story
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">Indian track cyclists will have a rare home opportunity to compete for international ranking points when Track Asia Cup II 2026 begins in New Delhi on 16 December. A 58-member Indian contingent across senior and junior categories is set to compete at the Indoor Cycling Velodrome, Indira Gandhi Sports Complex.</p>
+      </section>
+      <section id="a-big-international-field" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          A Big International Field
+        </h2>
+        <ul class="list-disc pl-6 text-slate-300 space-y-2">
+          <li>The UCI Class 1 event runs from 16 to 18 December.</li>
+          <li>India will field India A and India B squads.</li>
+          <li>Eleven visiting nations are expected, including Malaysia, Indonesia, Iran, Bangladesh, Pakistan and Uzbekistan.</li>
+        </ul>
+      </section>
+      <section id="events-on-the-programme" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Events on the Programme
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">The schedule includes Sprint, Team Sprint, Keirin, Team Pursuit, Omnium and Madison, along with additional non-Olympic events. Riders will compete across elite and junior categories.</p>
+      </section>
+      <section id="why-the-home-track-matters" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Why the Home Track Matters
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">The venue features an international-standard 250-metre indoor wooden track. Familiarity with the surface and home support may help Indian riders prepare for international competition, while strong results can add UCI ranking points.</p>
+      </section>
+      <section id="the-road-ahead" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          The Road Ahead
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">Ranking points matter for future World Championship qualification and the pathway towards Los Angeles 2028. The event also offers a useful test ahead of the Asian Cycling Championships next month.</p>
+      </section>
+      <section id="the-quick-take" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          The Quick Take
+        </h2>
+        <ul class="list-disc pl-6 text-slate-300 space-y-2">
+          <li>Dates: 16–18 December 2026</li>
+          <li>Indian contingent: 58 riders</li>
+          <li>Visiting nations: 11</li>
+          <li>Venue: IG Sports Complex, New Delhi</li>
+          <li>Event status: UCI Class 1</li>
+        </ul>
+      </section>
+
+      <section id="sources" class="mb-8">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Sources
+        </h2>
+        <ul class="list-disc pl-6 text-slate-300 space-y-2">
+          <li>IANS – Indian cyclists eye UCI ranking points as Track Asia Cup begins, 15 December 2026: <a href="https://ianslive.in/indian-cyclists-eye-vital-uci-ranking-points-on-home-velodrome-as-track-asia-cup-2026-begins-tomorrow--20261215181346" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline">ianslive.in</a></li>
+          <li>UCI – Official Track Asia Cup II event listing The event preview and schedule are based on information available on 15 December. The competition is scheduled to begin the following day.: <a href="https://www.uci.org/competition-details/2026/PIS/77852" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline">uci.org</a></li>
+        </ul>
+        <p class="text-xs text-slate-400 italic mt-6 pt-4 border-t border-slate-800">
+          Editorial note: This short-form sports explainer is written for quick mobile reading. Verify any later match result or official update before republishing.
+        </p>
+      </section>
+    `
+  },
+  {
     slug: 'fc-goa-churchill-brothers-2-2-goa-derby-december-2026',
     title: "Goa Derby Delivers Late Drama: FC Goa Fight Back Twice to Hold Churchill Brothers 2–2",
     shortTitle: "Goa Derby Delivers Late Drama: FC Goa Fight Back Twice to",
