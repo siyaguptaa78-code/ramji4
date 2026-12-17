@@ -22,6 +22,190 @@ export interface BlogPost {
 
 export const RAMJI4_BLOG_POSTS: BlogPost[] = [
   {
+    slug: 'pnb-ongc-4-1-shootout-nehru-hockey-tournament-2026',
+    title: "Punjab National Bank Eliminate ONGC 4–1 in Shootout at Nehru Hockey Tournament",
+    shortTitle: "Punjab National Bank Eliminate ONGC 4–1 in Shootout at",
+    metaTitle: "PNB Beat ONGC 4–1 in Shootout at Nehru Hockey Tournament 2026",
+    metaDescription: "Punjab National Bank defeated ONGC 4-1 in a shootout after a 1-1 draw in regulation time at the 62nd Nehru Men’s Hockey Tournament.",
+    category: "Hockey",
+    readTime: '3 Min Read',
+    publishedDate: "16 December 2026",
+    isoDate: "2026-12-16T14:00:00+05:30",
+    author: "RAMJI247 IPL Editorial Desk",
+    heroImage: '/images/blog/ramji247ipl-com-16-dec-2026-b.webp',
+    heroImageAlt: "Hockey player preparing to take a shot during a field hockey match; illustrative editorial image.",
+    heroImageCaption: "Illustrative editorial sports image; not an official event photograph.",
+    heroImageWidth: 434,
+    heroImageHeight: 362,
+    summary: "The teams finished 1–1 in regulation time before PNB held their nerve in the shootout at Shivaji Stadium.",
+    tableOfContents: [
+      { id: "the-story", label: "The Story" },
+      { id: "the-match-at-a-glance", label: "The Match at A Glance" },
+      { id: "pnb-take-control-in-the-shootout", label: "Pnb Take Control in the Shootout" },
+      { id: "why-this-result-matters", label: "Why This Result Matters" },
+      { id: "the-takeaway", label: "The Takeaway" },
+      { id: "the-quick-take", label: "The Quick Take" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <section id="the-story" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          The Story
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">Punjab National Bank advanced in the 62nd Nehru Men’s Hockey Tournament after defeating ONGC 4–1 in a shootout. The knockout match at Shivaji Stadium, New Delhi, ended 1–1 in regulation time before PNB converted their chances in the tiebreaker.</p>
+      </section>
+      <section id="the-match-at-a-glance" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          The Match at A Glance
+        </h2>
+        <ul class="list-disc pl-6 text-slate-300 space-y-2">
+          <li>Mahipal scored for PNB in the 18th minute.</li>
+          <li>Dilraj Singh equalised for ONGC in the 45th minute through a penalty corner.</li>
+          <li>The teams could not be separated in regulation time.</li>
+        </ul>
+      </section>
+      <section id="pnb-take-control-in-the-shootout" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Pnb Take Control in the Shootout
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">PNB won the shootout 4–1, securing their place in the next stage. Shootouts put pressure on both execution and goalkeeping, and PNB converted more consistently.</p>
+      </section>
+      <section id="why-this-result-matters" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Why This Result Matters
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">In a knockout tournament, advancing is the immediate priority. PNB move forward, while ONGC exit after a match that remained level for the full regulation period.</p>
+      </section>
+      <section id="the-takeaway" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          The Takeaway
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">The match was decided by composure from the spot rather than open-play dominance. PNB’s shootout performance made the difference after a tight 1–1 contest.</p>
+      </section>
+      <section id="the-quick-take" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          The Quick Take
+        </h2>
+        <ul class="list-disc pl-6 text-slate-300 space-y-2">
+          <li>Regulation score: PNB 1–1 ONGC</li>
+          <li>PNB scorer: Mahipal (18&#x27;)</li>
+          <li>ONGC scorer: Dilraj Singh (45&#x27;, PC)</li>
+          <li>Shootout: PNB won 4–1</li>
+        </ul>
+      </section>
+
+      <section id="sources" class="mb-8">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Sources
+        </h2>
+        <ul class="list-disc pl-6 text-slate-300 space-y-2">
+          <li>The Hindu – NCoE and PNB register wins in Nehru hockey, 16 December 2026 The 1–1 regulation score and 4–1 shootout result are taken from the published report.: <a href="https://ongcindia.com/documents/77751/2660534/News_16Dec26.pdf/5e82ee2c-f602-5df7-8f2d-2058822b3cd3#page=4" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline">ongcindia.com</a></li>
+        </ul>
+        <p class="text-xs text-slate-400 italic mt-6 pt-4 border-t border-slate-800">Editorial format: short mobile-first sections, humanized language and a quick-facts panel. Verify subsequent updates before republishing.</p>
+      </section>
+    `
+  },
+  {
+    slug: 'sai-ncoe-canara-bank-5-4-nehru-hockey-tournament-2026',
+    title: "SAI NCOE Edge Canara Bank 5–4 in Nine-Goal Nehru Hockey Tournament Thriller",
+    shortTitle: "SAI NCOE Edge Canara Bank 5–4 in Nine-Goal Nehru Hockey",
+    metaTitle: "SAI NCOE Beat Canara Bank 5–4 in Nehru Hockey Tournament",
+    metaDescription: "SAI NCOE defeated Canara Bank 5-4 in a nine-goal knockout match at the 62nd Nehru Men’s Hockey Tournament in New Delhi.",
+    category: "Hockey",
+    readTime: '3 Min Read',
+    publishedDate: "16 December 2026",
+    isoDate: "2026-12-16T09:00:00+05:30",
+    author: "RAMJI247 IPL Editorial Desk",
+    heroImage: '/images/blog/ramji247ipl-com-16-dec-2026-a.webp',
+    heroImageAlt: "Field hockey players contesting possession during a stadium match; illustrative editorial image.",
+    heroImageCaption: "Illustrative editorial sports image; not an official event photograph.",
+    heroImageWidth: 435,
+    heroImageHeight: 362,
+    summary: "A fast-paced knockout match at Shivaji Stadium produced goals from both sides, with SAI NCOE holding on for victory.",
+    tableOfContents: [
+      { id: "the-story", label: "The Story" },
+      { id: "a-nine-goal-contest", label: "A Nine-goal Contest" },
+      { id: "why-the-result-stood-out", label: "Why the Result Stood Out" },
+      { id: "tournament-context", label: "Tournament Context" },
+      { id: "the-takeaway", label: "The Takeaway" },
+      { id: "the-quick-take", label: "The Quick Take" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <section id="the-story" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          The Story
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">The 62nd Nehru Men’s Hockey Tournament opened with a high-scoring knockout contest in New Delhi. Sports Authority of India’s National Centre of Excellence defeated Canara Bank 5–4 at Shivaji Stadium, with both teams producing a flurry of goals around the half-time period.</p>
+      </section>
+      <section id="a-nine-goal-contest" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          A Nine-goal Contest
+        </h2>
+        <ul class="list-disc pl-6 text-slate-300 space-y-2">
+          <li>SAI NCOE won the match 5–4.</li>
+          <li>Sunit Lakra, Kiran Reddy, Boby Singh Dhami and Manish Kumar were among the scorers for SAI.</li>
+          <li>Canara Bank’s Pavan D.R. converted three penalty corners.</li>
+        </ul>
+      </section>
+      <section id="why-the-result-stood-out" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Why the Result Stood Out
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">Five goals across a short spell around half-time made the match an attacking spectacle. Canara Bank stayed in the contest through penalty-corner efficiency, but SAI NCOE managed to finish one goal ahead.</p>
+      </section>
+      <section id="tournament-context" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Tournament Context
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">The match was part of the knockout stage on the opening day of the 62nd edition. A knockout format raises the pressure because one defeat ends a team’s run in the competition.</p>
+      </section>
+      <section id="the-takeaway" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          The Takeaway
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">SAI NCOE progressed after a narrow win, while Canara Bank’s penalty-corner threat showed how set pieces can keep a team alive even when the match becomes stretched.</p>
+      </section>
+      <section id="the-quick-take" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          The Quick Take
+        </h2>
+        <ul class="list-disc pl-6 text-slate-300 space-y-2">
+          <li>Result: SAI NCOE 5–4 Canara Bank</li>
+          <li>Tournament: 62nd Nehru Men’s Hockey Tournament</li>
+          <li>Venue: Shivaji Stadium, New Delhi</li>
+          <li>Pavan D.R.: three penalty-corner goals</li>
+        </ul>
+      </section>
+
+      <section id="sources" class="mb-8">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Sources
+        </h2>
+        <ul class="list-disc pl-6 text-slate-300 space-y-2">
+          <li>The Hindu – NCoE and PNB register wins in Nehru hockey, 16 December 2026 The score and scorers are taken from the published match report. SAI NCOE is referred to as the winner of this knockout match.: <a href="https://ongcindia.com/documents/77751/2660534/News_16Dec26.pdf/5e82ee2c-f602-5df7-8f2d-2058822b3cd3#page=4" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline">ongcindia.com</a></li>
+        </ul>
+        <p class="text-xs text-slate-400 italic mt-6 pt-4 border-t border-slate-800">Editorial format: short mobile-first sections, humanized language and a quick-facts panel. Verify subsequent updates before republishing.</p>
+      </section>
+    `
+  },
+  {
     slug: 'veer-ahlawat-cidco-open-2026-round-one-64',
     title: "Veer Ahlawat Opens CIDCO Open with Bogey-Free 64 to Take Early Lead",
     shortTitle: "Veer Ahlawat Opens CIDCO Open with Bogey-Free 64 to Take",
