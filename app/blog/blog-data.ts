@@ -22,6 +22,201 @@ export interface BlogPost {
 
 export const RAMJI4_BLOG_POSTS: BlogPost[] = [
   {
+    slug: 'sporting-delhi-odisha-fc-1-0-aimen-isl-2026',
+    title: "Mohammed Aimen’s Strike Gives Sporting Club Delhi 1– 0 Win Over Odisha FC",
+    shortTitle: "Mohammed Aimen’s Strike Gives Sporting Club Delhi 1– 0",
+    metaTitle: "Sporting Club Delhi Beat Odisha FC 1-0 as Aimen Scores",
+    metaDescription: "Mohammed Aimen scored in the 45th minute as Sporting Club Delhi beat Odisha FC 1-0 in Bhubaneswar, moving up to sixth in the ISL table.",
+    category: "Football",
+    readTime: '3 Min Read',
+    publishedDate: "17 December 2026",
+    isoDate: "2026-12-17T14:00:00+05:30",
+    author: "RAMJI247 IPL Editorial Desk",
+    heroImage: '/images/blog/ramji247ipl-com-17-dec-2026-b.webp',
+    heroImageAlt: "Illustrative sports editorial image relevant to football • indian super league SOURCE & EDITORIAL NOTE • Indian Super League – Official match report Scoreline and goal minute are confirmed by the ISL’s official match report.",
+    heroImageCaption: "Illustrative AI-generated sports image; not an official event photograph.",
+    heroImageWidth: 428,
+    heroImageHeight: 356,
+    summary: "Delhi earned an away victory in Bhubaneswar and climbed three places to sixth in the ISL standings.",
+    tableOfContents: [
+      { id: "the-story", label: "The Story" },
+      { id: "the-moment-that-decided-it", label: "The Moment That Decided IT" },
+      { id: "odisha-had-their-chances", label: "Odisha Had Their Chances" },
+      { id: "what-the-result-means", label: "What the Result Means" },
+      { id: "the-bigger-isl-picture", label: "The Bigger ISL Picture" },
+      { id: "the-takeaway", label: "The Takeaway" },
+      { id: "the-quick-take", label: "The Quick Take" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <section id="the-story" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          The Story
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">Sporting Club Delhi came away from Bhubaneswar with three points after edging Odisha FC 1–0 in the Indian Super League on 16 December. Mohammed Aimen scored the decisive goal just before half-time in an open contest.</p>
+      </section>
+      <section id="the-moment-that-decided-it" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          The Moment That Decided IT
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">Aimen found the net in the 45th minute with a spectacular strike. The goal separated the teams after an entertaining first half at Kalinga Stadium.</p>
+      </section>
+      <section id="odisha-had-their-chances" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Odisha Had Their Chances
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">Everton Nascimento hit the woodwork from an Edwin Vanspaul cross, while Giorgi Aburjania forced goalkeeper Nora Fernandes into a diving save. Delhi also threatened on the counter.</p>
+      </section>
+      <section id="what-the-result-means" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          What the Result Means
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">The victory lifted Sporting Club Delhi three places to sixth. Odisha FC will be frustrated after creating opportunities but failing to convert them.</p>
+      </section>
+      <section id="the-bigger-isl-picture" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          The Bigger ISL Picture
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">Tight results can have a meaningful impact on the league table. Delhi will look to build on the away win, while Odisha need a more consistent scoring return.</p>
+      </section>
+      <section id="the-takeaway" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          The Takeaway
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">One well-timed finish made the difference. Delhi’s clean sheet and game management were as important as Aimen’s goal.</p>
+      </section>
+      <section id="the-quick-take" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          The Quick Take
+        </h2>
+        <ul class="list-disc pl-6 text-slate-300 space-y-2">
+          <li>Final score: Odisha FC 0–1 Sporting Club Delhi</li>
+          <li>Goal: Mohammed Aimen (45’)</li>
+          <li>Venue: Kalinga Stadium, Bhubaneswar</li>
+          <li>Delhi moved up to sixth</li>
+        </ul>
+      </section>
+
+      <section id="sources" class="mb-8">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Sources
+        </h2>
+        <ul class="list-disc pl-6 text-slate-300 space-y-2">
+          <li>indiansuperleague.com: <a href="https://www.indiansuperleague.com/news/aimens-stunner-fires-sporting-club-delhi-past-wasteful-odisha-fc" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline">indiansuperleague.com</a></li>
+        </ul>
+        <p class="text-xs text-slate-400 italic mt-6 pt-4 border-t border-slate-800">Editorial note: Concise factual explainer prepared on 17 December 2026. Featured image is illustrative.</p>
+      </section>
+    `
+  },
+  {
+    slug: 'india-men-world-squash-quarterfinals-2026',
+    title: "India Men Reach World Squash Quarter-Finals After 2–0 Win Over Germany",
+    shortTitle: "India Men Reach World Squash Quarter-Finals After 2–0 Win",
+    metaTitle: "India Men Enter World Squash Team Championship Quarter-Finals",
+    metaDescription: "India's men beat Germany 2-0 at the World Squash Team Championships in Cheongju, with Abhay Singh and Velavan Senthilkumar winning in straight games.",
+    category: "Squash",
+    readTime: '3 Min Read',
+    publishedDate: "17 December 2026",
+    isoDate: "2026-12-17T09:00:00+05:30",
+    author: "RAMJI247 IPL Editorial Desk",
+    heroImage: '/images/blog/ramji247ipl-com-17-dec-2026-a.webp',
+    heroImageAlt: "Illustrative sports editorial image relevant to squash • world team championships SOURCE & EDITORIAL NOTE • PTI / ThePrint – India men enter World Squash Team Championship quarters Scores and progression are based on reporting from 16–17 December 2026. Women’s classification matches are separate from the men’s quarter-final path.",
+    heroImageCaption: "Illustrative AI-generated sports image; not an official event photograph.",
+    heroImageWidth: 428,
+    heroImageHeight: 356,
+    summary: "Abhay Singh and Velavan Senthilkumar secured straight-game wins in Cheongju. The women’s team moved into classification matches.",
+    tableOfContents: [
+      { id: "the-story", label: "The Story" },
+      { id: "the-two-matches-that-sealed-it", label: "The Two Matches That Sealed IT" },
+      { id: "next-up-switzerland", label: "Next UP: Switzerland" },
+      { id: "womens-team-a-different-route", label: "Women’s Team: A Different Route" },
+      { id: "why-team-squash-is-different", label: "Why Team Squash Is Different" },
+      { id: "the-takeaway", label: "The Takeaway" },
+      { id: "the-quick-take", label: "The Quick Take" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <section id="the-story" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          The Story
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">India’s men produced a composed performance to reach the quarter-finals of the World Squash Team Championships in Cheongju, South Korea. They defeated Germany 2–0 on 16 December, with Abhay Singh and Velavan Senthilkumar winning their matches in straight games.</p>
+      </section>
+      <section id="the-two-matches-that-sealed-it" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          The Two Matches That Sealed IT
+        </h2>
+        <ul class="list-disc pl-6 text-slate-300 space-y-2">
+          <li>Abhay Singh beat Raphael Kandra 15–13, 11–4, 12–10.</li>
+          <li>Velavan Senthilkumar defeated Yannik Omlor 11–4, 11–6, 11–8.</li>
+        </ul>
+      </section>
+      <section id="next-up-switzerland" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Next UP: Switzerland
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">The Indian men moved into the last eight and were scheduled to face Switzerland. The quarter-final is another demanding test against a team that has progressed through the knockout stage.</p>
+      </section>
+      <section id="womens-team-a-different-route" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Women’s Team: A Different Route
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">India’s women lost 0–2 to Hong Kong China in the pre-quarter-finals. Anahat Singh and Joshna Chinappa were beaten, and the team moved into the 9th–16th place classification matches.</p>
+      </section>
+      <section id="why-team-squash-is-different" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Why Team Squash Is Different
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">Team events reward depth across the lineup. A strong first result can build momentum, but each tie still requires players to deliver under pressure.</p>
+      </section>
+      <section id="the-takeaway" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          The Takeaway
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">The men are through to the quarter-finals after two straight-game wins. The women’s campaign continues in the classification bracket.</p>
+      </section>
+      <section id="the-quick-take" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          The Quick Take
+        </h2>
+        <ul class="list-disc pl-6 text-slate-300 space-y-2">
+          <li>India men beat Germany 2–0</li>
+          <li>Abhay Singh won 3–0</li>
+          <li>Velavan Senthilkumar won 3–0</li>
+          <li>Quarter-final opponent: Switzerland</li>
+        </ul>
+      </section>
+
+      <section id="sources" class="mb-8">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Sources
+        </h2>
+        <ul class="list-disc pl-6 text-slate-300 space-y-2">
+          <li>theprint.in: <a href="https://theprint.in/sport/india-men-enter-world-squash-team-championship-quarters/3128465/" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline">theprint.in</a></li>
+        </ul>
+        <p class="text-xs text-slate-400 italic mt-6 pt-4 border-t border-slate-800">Editorial note: Concise factual explainer prepared on 17 December 2026. Featured image is illustrative.</p>
+      </section>
+    `
+  },
+  {
     slug: 'pnb-ongc-4-1-shootout-nehru-hockey-tournament-2026',
     title: "Punjab National Bank Eliminate ONGC 4–1 in Shootout at Nehru Hockey Tournament",
     shortTitle: "Punjab National Bank Eliminate ONGC 4–1 in Shootout at",
