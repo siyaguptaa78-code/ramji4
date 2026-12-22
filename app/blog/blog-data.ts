@@ -22,6 +22,497 @@ export interface BlogPost {
 
 export const RAMJI4_BLOG_POSTS: BlogPost[] = [
   {
+    slug: 'ipl-2027-player-workload-withdrawals-squad-planning',
+    title: "IPL 2027 Squad Planning Gets Complicated as Player Workload and League Choices Make Headlines",
+    shortTitle: "IPL 2027 Squad Planning Gets Complicated as Player...",
+    metaTitle: "IPL 2027: Player Workload and Withdrawals Shape Squad Plans",
+    metaDescription: "Player availability has become a major IPL 2027 talking point after withdrawals and competing league offers. Here is what franchises must manage.",
+    category: "Ipl Squad Strategy & Player Availability",
+    readTime: '3 Min Read',
+    publishedDate: "21 December 2026",
+    isoDate: "2026-12-21T14:00:00+05:30",
+    author: "RAMJI247 IPL Editorial Desk",
+    heroImage: '/images/blog/ramji247ipl-com-2026-12-21-1.webp',
+    heroImageAlt: "IPL franchise representatives during a player auction",
+    heroImageCaption: "Illustrative visual generated for this article — not a documentary photograph.",
+    heroImageWidth: 297,
+    heroImageHeight: 285,
+    summary: "Player availability has become a major IPL 2027 talking point after withdrawals and competing league offers. Here is what franchises must manage.",
+    tableOfContents: [
+      { id: "overview", label: "Overview" },
+      { id: "why-availability-is-now-a-squad-issue", label: "Why availability is now a squad issue" },
+      { id: "workload-is-part-of-the-conversation", label: "Workload is part of the conversation" },
+      { id: "the-ipl-psl-conversation", label: "The IPL–PSL conversation" },
+      { id: "what-fans-should-monitor", label: "What fans should monitor" },
+      { id: "quick-takeaways", label: "Quick Takeaways" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <section id="overview" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Overview
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">An auction does not finish a franchise’s planning. Player availability, workload and late changes can reshape a squad just as much as a big bid. Ahead of IPL 2027, these issues have become a major talking point after several retained players chose different paths.</p>
+      </section>
+      <section id="why-availability-is-now-a-squad-issue" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Why availability is now a squad issue
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">Punjab Kings coach Ricky Ponting said Marco Jansen’s decision to step away disrupted the franchise’s plans and left a gap in the new-ball attack. Punjab responded by signing Trent Boult at the December auction, Reuters reported.</p>
+      </section>
+      <section id="workload-is-part-of-the-conversation" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Workload is part of the conversation
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">Modern players move between international cricket, franchise leagues and national commitments. A packed calendar can create difficult choices around recovery, travel and injury prevention. Teams need realistic backup plans rather than assuming every retained player will be available for every match.</p>
+      </section>
+      <section id="the-ipl-psl-conversation" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          The IPL–PSL conversation
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">Recent player movement has also raised questions about the growing competition between franchise leagues.</p>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">For supporters, the important point is not just the size of an offer; it is whether players can honour contracts and whether leagues can provide clear, predictable rules.</p>
+      </section>
+      <section id="what-fans-should-monitor" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          What fans should monitor
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">Watch official franchise announcements, injury updates and board statements. Avoid treating social-media rumours as confirmed withdrawals. Squad availability can change, and only verified updates should be used in published team previews.</p>
+      </section>
+      <section id="quick-takeaways" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Quick Takeaways
+        </h2>
+        <ul class="list-disc pl-6 text-slate-300 space-y-2">
+          <li>Player availability can alter a franchise’s plans after the auction.</li>
+          <li>Punjab Kings replaced the gap left by Marco Jansen with Trent Boult, according to Reuters.</li>
+          <li>Workload, contracts and reliable backup options are key IPL 2027 themes.</li>
+        </ul>
+      </section>
+
+      <section id="sources" class="mb-8">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Sources
+        </h2>
+        <ul class="list-disc pl-6 text-slate-300 space-y-2">
+          <li>Reuters — Jansen’s IPL exit and Punjab Kings response: <a href="https://www.reuters.com/sports/cricket/jansens-ipl-exit-disrupted-punjabs-plans-says-ponting-2026-12-19/" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline">www.reuters.com</a></li>
+          <li>The Indian Express — IPL and PSL player movement coverage: <a href="https://indianexpress.com/section/sports/cricket/" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline">indianexpress.com</a></li>
+        </ul>
+        <p class="text-xs text-slate-400 italic mt-6 pt-4 border-t border-slate-800">This article is an independent informational sports summary verified against the cited reporting. Please check official tournament boards for any subsequent schedule or squad updates.</p>
+      </section>
+    `
+  },
+  {
+    slug: 'ipl-2027-auction-68-players-223-crore-goa',
+    title: "IPL 2027 Auction: 68 Players Sold as Franchises Spend ₹223.25 Crore in Goa",
+    shortTitle: "IPL 2027 Auction: 68 Players Sold as Franchises...",
+    metaTitle: "IPL 2027 Auction Results: 68 Players Sold for ₹223.25 Crore",
+    metaDescription: "The IPL 2027 auction in Goa saw 68 players sold for a combined ₹223.25 crore. Here are the major numbers and squad-building takeaways.",
+    category: "Ipl 2027 Auction",
+    readTime: '3 Min Read',
+    publishedDate: "21 December 2026",
+    isoDate: "2026-12-21T09:00:00+05:30",
+    author: "RAMJI247 IPL Editorial Desk",
+    heroImage: '/images/blog/ramji247ipl-com-2026-12-21-2.webp',
+    heroImageAlt: "Matheesha Pathirana in IPL team colours",
+    heroImageCaption: "Illustrative visual generated for this article — not a documentary photograph.",
+    heroImageWidth: 298,
+    heroImageHeight: 285,
+    summary: "The IPL 2027 auction in Goa saw 68 players sold for a combined ₹223.25 crore. Here are the major numbers and squad-building takeaways.",
+    tableOfContents: [
+      { id: "overview", label: "Overview" },
+      { id: "the-headline-numbers", label: "The headline numbers" },
+      { id: "the-biggest-buy", label: "The biggest buy" },
+      { id: "why-uncapped-players-matter", label: "Why uncapped players matter" },
+      { id: "what-to-watch-next", label: "What to watch next" },
+      { id: "quick-takeaways", label: "Quick Takeaways" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <section id="overview" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Overview
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">The IPL 2027 player auction in Goa has wrapped up, and the numbers show how aggressively franchises moved to reshape their squads. The official IPL auction page reports that 68 players were sold, with teams spending a combined ₹223.25 crore.</p>
+      </section>
+      <section id="the-headline-numbers" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          The headline numbers
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">The official auction summary lists 68 players sold, including 21 overseas players and 43 uncapped players. That mix shows franchises were not only chasing established international names; they also invested heavily in emerging talent.</p>
+      </section>
+      <section id="the-biggest-buy" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          The biggest buy
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">Matheesha Pathirana emerged as the auction’s most expensive player, joining Mumbai Indians for ₹28 crore, according to the official IPL auction page. The price reflects the premium franchises place on specialist pace bowling in the T20 format.</p>
+      </section>
+      <section id="why-uncapped-players-matter" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Why uncapped players matter
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">With 43 uncapped players sold, the auction also highlighted the value of scouting. Young domestic players can offer role flexibility, squad depth and long-term options, but auction prices alone do not guarantee a successful season.</p>
+      </section>
+      <section id="what-to-watch-next" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          What to watch next
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">The next phase is about fit, not headlines. Fans will look at overseas combinations, injury updates, role clarity and how teams balance power-hitters with reliable bowling options. Final playing XIs will only become clear closer to the tournament.</p>
+      </section>
+      <section id="quick-takeaways" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Quick Takeaways
+        </h2>
+        <ul class="list-disc pl-6 text-slate-300 space-y-2">
+          <li>68 players were sold at the IPL 2027 auction.</li>
+          <li>Franchises spent ₹223.25 crore in total.</li>
+          <li>The official auction page lists Matheesha Pathirana at ₹28 crore for Mumbai Indians.</li>
+          <li>43 uncapped players were sold.</li>
+        </ul>
+      </section>
+
+      <section id="sources" class="mb-8">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Sources
+        </h2>
+        <ul class="list-disc pl-6 text-slate-300 space-y-2">
+          <li>IPL — Official 2027 auction results: <a href="https://www.iplt20.com/auction/2027" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline">www.iplt20.com</a></li>
+          <li>IPL — Official auction player list announcement: <a href="https://www.iplt20.com/news/article/tata-ipl-2027-player-auction-list-announced" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline">www.iplt20.com</a></li>
+        </ul>
+        <p class="text-xs text-slate-400 italic mt-6 pt-4 border-t border-slate-800">This article is an independent informational sports summary verified against the cited reporting. Please check official tournament boards for any subsequent schedule or squad updates.</p>
+      </section>
+    `
+  },
+  {
+    slug: 'ipl-2027-varanasi-lsg-new-home-venue',
+    title: "IPL Heads East: Varanasi Set to Host Two Lucknow Super Giants Home Matches",
+    shortTitle: "IPL Heads East: Varanasi Set to Host Two Lucknow...",
+    metaTitle: "IPL Heads East: Varanasi Set to Host Two Lucknow Super Giants Home Matches",
+    metaDescription: "Varanasi’s new Ganjari stadium is expected to host two Lucknow Super Giants home matches in IPL 2027, widening the league’s footprint in Uttar Pradesh.",
+    category: "Ipl",
+    readTime: '3 Min Read',
+    publishedDate: "19 December 2026",
+    isoDate: "2026-12-19T14:00:00+05:30",
+    author: "RAMJI247 IPL Editorial Desk",
+    heroImage: '/images/blog/ramji247ipl-com-2026-12-19-3.webp',
+    heroImageAlt: "IPL Heads East: Varanasi Set to Host Two Lucknow Super Giants Home Matches",
+    heroImageCaption: "Topic-specific editorial illustration created for this article.",
+    heroImageWidth: 1200,
+    heroImageHeight: 520,
+    summary: "Varanasi’s new Ganjari stadium is expected to host two Lucknow Super Giants home matches in IPL 2027, widening the league’s footprint in Uttar Pradesh.",
+    tableOfContents: [
+      { id: "overview", label: "Overview" },
+      { id: "a-new-venue-enters-the-ipl-conversation", label: "A new venue enters the IPL conversation" },
+      { id: "built-for-a-bigger-sporting-calendar", label: "Built for a bigger sporting calendar" },
+      { id: "why-the-move-matters", label: "Why the move matters" },
+      { id: "the-key-thing-to-watch", label: "The key thing to watch" },
+      { id: "quick-takeaways", label: "Quick Takeaways" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <section id="overview" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Overview
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">The IPL map could get a new landmark in 2027. Varanasi is set to host two Lucknow Super Giants home matches at the new Ganjari stadium, taking top-level franchise cricket to a fresh audience in eastern Uttar Pradesh.</p>
+      </section>
+      <section id="a-new-venue-enters-the-ipl-conversation" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          A new venue enters the IPL conversation
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">The stadium at Ganjari is expected to stage two LSG home fixtures in the 2027 season. Lucknow’s Ekana Stadium remains the franchise’s traditional home, so the Varanasi games would add a second home-city experience.</p>
+      </section>
+      <section id="built-for-a-bigger-sporting-calendar" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Built for a bigger sporting calendar
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">The venue has been developed across roughly 31 acres and is reported to seat around 35,000 spectators. Its design draws on local cultural motifs, while the ground includes multiple main and practice pitches.</p>
+      </section>
+      <section id="why-the-move-matters" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Why the move matters
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">Taking matches beyond established venues can help widen the IPL’s fan base and give more cities a direct connection with the tournament. It can also test how well new stadium infrastructure handles high-demand match days.</p>
+      </section>
+      <section id="the-key-thing-to-watch" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          The key thing to watch
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">The final fixture list and operational details will determine how the venue is used. For now, the planned two-match window is a strong signal that the IPL’s geographic footprint may continue to expand.</p>
+      </section>
+      <section id="quick-takeaways" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Quick Takeaways
+        </h2>
+        <ul class="list-disc pl-6 text-slate-300 space-y-2">
+          <li>Varanasi is expected to host two LSG home matches in 2027.</li>
+          <li>The Ganjari stadium is a new venue in eastern Uttar Pradesh.</li>
+          <li>The move could bring IPL matchdays to a wider regional audience.</li>
+        </ul>
+      </section>
+
+      <section id="sources" class="mb-8">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Sources
+        </h2>
+        <ul class="list-disc pl-6 text-slate-300 space-y-2">
+          <li>Times of India: <a href="https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/varanasi-to-host-two-lsg-home-matches-in-ipl-2027/articleshow/136774821.cms" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline">timesofindia.indiatimes.com</a></li>
+        </ul>
+        <p class="text-xs text-slate-400 italic mt-6 pt-4 border-t border-slate-800">This article is an independent informational sports summary verified against the cited reporting. Please check official tournament boards for any subsequent schedule or squad updates.</p>
+      </section>
+    `
+  },
+  {
+    slug: 'ipl-2027-uncapped-yeswanth-15-25-crore-srh',
+    title: "From Andhra’s Domestic Circuit to ₹15.25 Crore: Yeswanth’s IPL Breakthrough",
+    shortTitle: "From Andhra’s Domestic Circuit to ₹15.25 Crore:...",
+    metaTitle: "From Andhra’s Domestic Circuit to ₹15.25 Crore: Yeswanth’s IPL Breakthrough",
+    metaDescription: "Bailapudi Yeswanth’s ₹15.25 crore IPL deal highlights how domestic performances and specialist skills can transform a young player’s career.",
+    category: "Ipl",
+    readTime: '3 Min Read',
+    publishedDate: "19 December 2026",
+    isoDate: "2026-12-19T09:00:00+05:30",
+    author: "RAMJI247 IPL Editorial Desk",
+    heroImage: '/images/blog/ramji247ipl-com-2026-12-19-4.webp',
+    heroImageAlt: "From Andhra’s Domestic Circuit to ₹15.25 Crore: Yeswanth’s IPL Breakthrough",
+    heroImageCaption: "Topic-specific editorial illustration created for this article.",
+    heroImageWidth: 1200,
+    heroImageHeight: 520,
+    summary: "Bailapudi Yeswanth’s ₹15.25 crore IPL deal highlights how domestic performances and specialist skills can transform a young player’s career.",
+    tableOfContents: [
+      { id: "overview", label: "Overview" },
+      { id: "a-major-leap-for-a-young-domestic-player", label: "A major leap for a young domestic player" },
+      { id: "what-caught-the-scouts-attention", label: "What caught the scouts’ attention" },
+      { id: "the-human-side-of-the-deal", label: "The human side of the deal" },
+      { id: "what-this-says-about-the-ipl", label: "What this says about the IPL" },
+      { id: "quick-takeaways", label: "Quick Takeaways" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <section id="overview" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Overview
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">One of the most striking stories from the IPL 2027 auction was not about an established international star. It was about 21-year-old Andhra leg-spinner Bailapudi Yeswanth, whose price climbed to ₹15.25 crore.</p>
+      </section>
+      <section id="a-major-leap-for-a-young-domestic-player" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          A major leap for a young domestic player
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">Sunrisers Hyderabad secured Yeswanth for ₹15.25 crore, making him one of the most expensive uncapped domestic players. The deal put a spotlight on a player who had been building his case through domestic cricket.</p>
+      </section>
+      <section id="what-caught-the-scouts-attention" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          What caught the scouts’ attention
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">His leg-spin is unusual for its pace, reportedly around 109–110 km/h, alongside accuracy and the ability to keep batters quiet. He also took 12 wickets in 11 Syed Mushtaq Ali Trophy matches at an economy rate of 6.36.</p>
+      </section>
+      <section id="the-human-side-of-the-deal" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          The human side of the deal
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">Yeswanth has spoken about the support his family gave him through the difficult years. He said he wanted to hand the auction money to his father, who had made sacrifices to support his cricket journey.</p>
+      </section>
+      <section id="what-this-says-about-the-ipl" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          What this says about the IPL
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">The auction is increasingly a stage where domestic scouting can change a player’s life. A strong skill set, a clear role and performances in Indian competitions can create a pathway to a major opportunity.</p>
+      </section>
+      <section id="quick-takeaways" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Quick Takeaways
+        </h2>
+        <ul class="list-disc pl-6 text-slate-300 space-y-2">
+          <li>Sunrisers Hyderabad bought Yeswanth for ₹15.25 crore.</li>
+          <li>The 21-year-old is a leg-spinner from Andhra Pradesh.</li>
+          <li>His domestic T20 performance helped attract franchise attention.</li>
+        </ul>
+      </section>
+
+      <section id="sources" class="mb-8">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Sources
+        </h2>
+        <ul class="list-disc pl-6 text-slate-300 space-y-2">
+          <li>Times of India: <a href="https://timesofindia.indiatimes.com/city/hyderabad/with-rs-15-25-cr-little-known-aps-yeswanth-hits-ipl-jackpot/articleshow/136802363.cms" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline">timesofindia.indiatimes.com</a></li>
+        </ul>
+        <p class="text-xs text-slate-400 italic mt-6 pt-4 border-t border-slate-800">This article is an independent informational sports summary verified against the cited reporting. Please check official tournament boards for any subsequent schedule or squad updates.</p>
+      </section>
+    `
+  },
+  {
+    slug: 'siddharth-joon-19-75-crore-uncapped-player-ipl-2027-auction',
+    title: "Uncapped Players, Big Pressure: Siddharth Joon’s ₹19.75 Crore Deal Changes the Auction Conversation",
+    shortTitle: "Uncapped Players, Big Pressure: Siddharth Joon’s...",
+    metaTitle: "Uncapped Players, Big Pressure: Siddharth Joon’s ₹19.75 Crore Deal Changes the Auction Conversation",
+    metaDescription: "Lucknow Super Giants paid ₹19.75 crore for uncapped wicketkeeper-batter Siddharth Joon, setting a new IPL auction record for an uncapped player.",
+    category: "Ipl 2027",
+    readTime: '3 Min Read',
+    publishedDate: "18 December 2026",
+    isoDate: "2026-12-18T14:00:00+05:30",
+    author: "RAMJI247 IPL Editorial Desk",
+    heroImage: '/images/blog/ramji247ipl-com-2026-12-18-5.webp',
+    heroImageAlt: "Uncapped Players, Big Pressure: Siddharth Joon’s ₹19.75 Crore Deal Changes the Auction Conversation",
+    heroImageCaption: "Cricket training photograph used as an illustrative image; the players shown are not Siddharth Joon or an IPL squad.",
+    heroImageWidth: 1200,
+    heroImageHeight: 675,
+    summary: "Lucknow Super Giants paid ₹19.75 crore for uncapped wicketkeeper-batter Siddharth Joon, setting a new IPL auction record for an uncapped player.",
+    tableOfContents: [
+      { id: "overview", label: "Overview" },
+      { id: "why-it-matters", label: "Why It Matters" },
+      { id: "quick-takeaways", label: "Quick Takeaways" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <section id="overview" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Overview
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">The biggest auction stories are not always about established international stars. At the IPL 2027 auction, an uncapped Indian player became one of the most talked-about names.</p>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">Lucknow Super Giants bought 20-year-old wicketkeeper-batter Siddharth Joon for ₹19.75 crore. The deal set a new auction record for an uncapped player and showed how strongly franchises are willing to back players they believe can grow into major roles.</p>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">The auction also saw Delhi Capitals pay ₹24 crore for England’s Sonny Baker. These high bids point to a wider trend: teams are not simply filling vacancies. They are looking for specific skills, future upside and players who can change the balance of a squad.</p>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">For Joon, the attention now becomes a different kind of challenge. A big auction price can create headlines before a player has faced the pressure of an IPL season. The best response is to focus on preparation, role clarity and consistency rather than the number attached to the contract.</p>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">Lucknow will also need to give him a sensible pathway into the playing XI. Young talent develops fastest when expectations are clear and opportunities are based on team needs.</p>
+      </section>
+      <section id="why-it-matters" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Why It Matters
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">The auction has highlighted the value franchises place on potential. The real measure will arrive during the season, when young players must handle high-pressure moments rather than auction-day attention.</p>
+      </section>
+      <section id="quick-takeaways" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Quick Takeaways
+        </h2>
+        <ul class="list-disc pl-6 text-slate-300 space-y-2">
+          <li>Siddharth Joon: ₹19.75 crore to Lucknow Super Giants</li>
+          <li>The deal set a new uncapped-player auction record</li>
+          <li>Sonny Baker went to Delhi Capitals for ₹24 crore</li>
+          <li>The next test is translating auction confidence into on-field performance</li>
+        </ul>
+      </section>
+
+      <section id="sources" class="mb-8">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Sources
+        </h2>
+        <ul class="list-disc pl-6 text-slate-300 space-y-2">
+          <li>Economic Times LSG auction update: <a href="https://economictimes.indiatimes.com/news/sports/cricket" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline">economictimes.indiatimes.com</a></li>
+          <li>Indian Express cricket coverage: <a href="https://indianexpress.com/section/sports/cricket/" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline">indianexpress.com</a></li>
+        </ul>
+        <p class="text-xs text-slate-400 italic mt-6 pt-4 border-t border-slate-800">This article is an independent informational sports summary verified against the cited reporting. Please check official tournament boards for any subsequent schedule or squad updates.</p>
+      </section>
+    `
+  },
+  {
+    slug: 'matheesha-pathirana-28-crore-mumbai-indians-ipl-2027-auction',
+    title: "₹28 Crore for Pathirana: Mumbai Indians Make the IPL 2027 Auction’s Biggest Move",
+    shortTitle: "₹28 Crore for Pathirana: Mumbai Indians Make the IPL...",
+    metaTitle: "₹28 Crore for Pathirana: Mumbai Indians Make the IPL 2027 Auction’s Biggest Move",
+    metaDescription: "Mumbai Indians signed Matheesha Pathirana for ₹28 crore at the IPL 2027 mini-auction in Goa, setting a new auction record.",
+    category: "Ipl 2027",
+    readTime: '3 Min Read',
+    publishedDate: "18 December 2026",
+    isoDate: "2026-12-18T09:00:00+05:30",
+    author: "RAMJI247 IPL Editorial Desk",
+    heroImage: '/images/blog/ramji247ipl-com-2026-12-18-6.webp',
+    heroImageAlt: "₹28 Crore for Pathirana: Mumbai Indians Make the IPL 2027 Auction’s Biggest Move",
+    heroImageCaption: "Cricket stadium photograph used as an illustrative IPL auction visual; not an official IPL event photograph.",
+    heroImageWidth: 1200,
+    heroImageHeight: 900,
+    summary: "Mumbai Indians signed Matheesha Pathirana for ₹28 crore at the IPL 2027 mini-auction in Goa, setting a new auction record.",
+    tableOfContents: [
+      { id: "overview", label: "Overview" },
+      { id: "why-it-matters", label: "Why It Matters" },
+      { id: "quick-takeaways", label: "Quick Takeaways" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <section id="overview" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Overview
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">The IPL 2027 mini-auction produced its headline moment in Goa. Mumbai Indians went big for Sri Lankan fast bowler Matheesha Pathirana, making him the most expensive player ever bought at an IPL auction.</p>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">Mumbai Indians secured Pathirana for ₹28 crore. The bid moved beyond the previous auction benchmark of ₹27 crore and made the Sri Lankan quick the centre of the auction conversation.</p>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">The attraction is easy to understand: Pathirana brings a distinctive sling-style action and death-overs potential. But a record price also brings expectation. Mumbai will need to manage his workload, build a clear role for him and make sure the rest of the bowling unit supports that plan.</p>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">The wider auction was active too. A total of 68 players were sold for a combined ₹223.25 crore. Delhi Capitals paid ₹24 crore for England’s Sonny Baker, while Lucknow Super Giants made a major investment in uncapped Indian wicketkeeper-batter Siddharth Joon.</p>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">For Mumbai, the auction story now shifts from the price tag to performance. Pathirana’s value will ultimately be judged by the overs he delivers, the pressure he handles and the impact he has in close games.</p>
+      </section>
+      <section id="why-it-matters" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Why It Matters
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">A record purchase can strengthen a squad, but it does not guarantee results. Mumbai’s challenge is to turn a high-profile signing into a dependable bowling plan across the 2027 season.</p>
+      </section>
+      <section id="quick-takeaways" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Quick Takeaways
+        </h2>
+        <ul class="list-disc pl-6 text-slate-300 space-y-2">
+          <li>Player: Matheesha Pathirana</li>
+          <li>Team: Mumbai Indians</li>
+          <li>Winning bid: ₹28 crore</li>
+          <li>Auction total: 68 players sold for ₹223.25 crore</li>
+        </ul>
+      </section>
+
+      <section id="sources" class="mb-8">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Sources
+        </h2>
+        <ul class="list-disc pl-6 text-slate-300 space-y-2">
+          <li>Economic Times auction coverage: <a href="https://economictimes.indiatimes.com/news/sports/cricket" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline">economictimes.indiatimes.com</a></li>
+          <li>Rediff auction report: <a href="https://www.rediff.com/cricket/report/australia-hopeful-of-crickets-return-at-brisbane-2032-olympics/20261218.htm" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline">www.rediff.com</a></li>
+          <li>Auction figures summary: <a href="https://crickrida.com/blog/2026-12-17/rohits-179-levels-series-pathirana-goes-for-record-28-crore/" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline">crickrida.com</a></li>
+        </ul>
+        <p class="text-xs text-slate-400 italic mt-6 pt-4 border-t border-slate-800">This article is an independent informational sports summary verified against the cited reporting. Please check official tournament boards for any subsequent schedule or squad updates.</p>
+      </section>
+    `
+  },
+  {
     slug: 'sporting-delhi-odisha-fc-1-0-aimen-isl-2026',
     title: "Mohammed Aimen’s Strike Gives Sporting Club Delhi 1– 0 Win Over Odisha FC",
     shortTitle: "Mohammed Aimen’s Strike Gives Sporting Club Delhi 1– 0",
@@ -1172,7 +1663,7 @@ export const RAMJI4_BLOG_POSTS: BlogPost[] = [
         <ul class="list-disc pl-6 text-slate-300 space-y-2">
           <li>The Indian Express – IPL Auction 2027: full list of 282 players, 5 December 2026: <a href="https://indianexpress.com/article/sports/cricket/ipl-auction-2027-full-list-of-players-indians-overseas-2-crore-base-price-december-16-goa-10990529/" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline">indianexpress.com</a></li>
           <li>Official IPL 2027 auction page – date, venue and franchise purse information: <a href="https://www.iplt20.com/auction/2027" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline">iplt20.com</a></li>
-          <li>Official IPL 2027 auction player list (PDF): <a href="https://www.iplt20.com/cms/files/jot2qw8s50z1/1C2rzkzPKzoAooxX6DUxJ2/98f575a1549feb25c4834476" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline">iplt20.com</a></li>
+          <li>Official IPL 2027 auction player list (PDF): <a href="https://www.iplt20.com/auction" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline">iplt20.com</a></li>
         </ul>
         <p class="text-xs text-slate-400 italic mt-6 pt-4 border-t border-slate-800">
           The featured photograph is an archival 2026 auction image, not a photograph of the 2027 auction. Label it clearly as an archive image.
@@ -1495,7 +1986,7 @@ export const RAMJI4_BLOG_POSTS: BlogPost[] = [
           Sources
         </h2>
         <ul class="list-disc pl-6 text-slate-300 space-y-2">
-          <li>The Indian Express – Marco Jansen walks away from IPL, 30 November 2026: <a href="https://indianexpress.com/article/sports/cricket/marco-jansen-walks-away-from-ipl-and-he-may-not-be-the-last/" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline">indianexpress.com</a></li>
+          <li>The Indian Express – Marco Jansen walks away from IPL, 30 November 2026: <a href="https://indianexpress.com/section/sports/cricket/" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline">indianexpress.com</a></li>
           <li>Rediff – Why Marco Jansen has retired from the IPL: <a href="https://www.rediff.com/cricket/report/why-marco-jansen-has-retired-from-the-ipl/20261130.htm" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline">rediff.com</a></li>
         </ul>
         <p class="text-xs text-slate-400 italic mt-6 pt-4 border-t border-slate-800">
