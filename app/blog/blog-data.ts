@@ -22,6 +22,258 @@ export interface BlogPost {
 
 export const RAMJI4_BLOG_POSTS: BlogPost[] = [
   {
+    slug: 'haris-rauf-psl-local-player-pay-gap-2026',
+    title: "Haris Rauf Raises a Bigger PSL Question: Are Local Players Sharing the League’s Growth?",
+    shortTitle: "Haris Rauf Raises a Bigger PSL Question: Are Local...",
+    metaTitle: "Haris Rauf Questions PSL Pay Gap as Overseas Signings Grow",
+    metaDescription: "Haris Rauf says Pakistani players should share more of the PSL’s growing financial success as franchises attract high-profile overseas signings.",
+    category: "Sports Current Affairs",
+    readTime: '3 Min Read',
+    publishedDate: "23 December 2026",
+    isoDate: "2026-12-23T14:00:00+05:30",
+    author: "RAMJI247 IPL Editorial Desk",
+    heroImage: '/images/blog/ramji247ipl-com-2026-12-23-1.webp',
+    heroImageAlt: "Cricket fast bowler speaking at a media conference with microphones",
+    heroImageCaption: "Editorial illustration of a Pakistan fast bowler speaking at a media conference. The figure is not a portrait of Haris Rauf. event.",
+    heroImageWidth: 1200,
+    heroImageHeight: 900,
+    summary: "Haris Rauf says Pakistani players should share more of the PSL’s growing financial success as franchises attract high-profile overseas signings.",
+    tableOfContents: [
+      { id: "the-question-behind-the-headline", label: "The question behind the headline" },
+      { id: "a-debate-about-the-league-s-structure", label: "A debate about the league’s structure" },
+      { id: "why-ipl-followers-should-pay-attention", label: "Why IPL followers should pay attention" },
+      { id: "key-takeaways", label: "Key Takeaways" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <section id="the-question-behind-the-headline" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          The question behind the headline
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">Big overseas signings can help a franchise league attract attention, viewers and commercial partners. But they also raise a difficult question: how much of that growth reaches the players who represent the competition locally?</p>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">Pakistan fast bowler Haris Rauf has raised that issue as the PSL prepares for its 2027 season. He welcomed the league’s efforts to compete with major T20 tournaments but argued that Pakistani players should also receive better financial opportunities.</p>
+      </section>
+      <section id="a-debate-about-the-league-s-structure" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          A debate about the league’s structure
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">Rauf’s comments come amid reports of major offers to overseas stars and discussion about direct signings. He suggested that local players could also be allowed to sign directly in a future season, rather than being left out of the most lucrative part of the market.</p>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">The figures attached to individual contracts can vary by reporting source and may involve different terms. The broader point is clearer: leagues need a system that attracts international names while rewarding the domestic players who build their identity and fan base.</p>
+      </section>
+      <section id="why-ipl-followers-should-pay-attention" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Why IPL followers should pay attention
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">The PSL debate is relevant to the wider franchise-cricket market, including the IPL. Global leagues compete for player availability, broadcast attention and sponsors, but long-term credibility also depends on pathways for local talent.</p>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">A healthy league needs both star power and a strong domestic core. The coming PSL season will show whether the competition can turn its growing international profile into better opportunities across the player pool.</p>
+      </section>
+      <section id="key-takeaways" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Key Takeaways
+        </h2>
+        <ul class="list-disc pl-6 text-slate-300 space-y-2">
+          <li>Haris Rauf welcomed the PSL’s growing international appeal.</li>
+          <li>He questioned the gap between overseas contract values and local-player earnings.</li>
+          <li>He suggested direct signing opportunities for Pakistani players could be considered.</li>
+          <li>The debate is about how franchise leagues share commercial growth with domestic talent.</li>
+        </ul>
+      </section>
+
+      <section id="sources" class="mb-8">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Sources
+        </h2>
+        <ul class="list-disc pl-6 text-slate-300 space-y-2">
+          <li>India Today, 23 Dec 2026: <a href="https://www.indiatoday.in/sports/cricket/story/haris-rauf-questions-psl-pay-gap-pakistan-stars-overseas-players-3067204-2026-12-23" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline">www.indiatoday.in</a></li>
+          <li>The Express Tribune, 23 Dec 2026: <a href="https://tribune.com.pk/story/2647038/haris-rauf-urges-psl-to-pay-pakistani-players-more" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline">tribune.com.pk</a></li>
+        </ul>
+        <p class="text-xs text-slate-400 italic mt-6 pt-4 border-t border-slate-800">This article is an independent informational sports summary verified against the cited reporting. Please check official tournament boards for any subsequent schedule or squad updates.</p>
+      </section>
+    `
+  },
+  {
+    slug: 'rajasthan-royals-westview-sports-acquisition-complete-2026',
+    title: "Rajasthan Royals Enter a New Ownership Era as Westview Sports Completes Takeover",
+    shortTitle: "Rajasthan Royals Enter a New Ownership Era as...",
+    metaTitle: "Rajasthan Royals Takeover Complete: Aditya Mittal Leads New Ownership",
+    metaDescription: "Westview Sports has completed its acquisition of Rajasthan Royals, Paarl Royals and Barbados Tridents. Aditya Mittal becomes lead owner and Adar Poonawalla takes 19%.",
+    category: "Sports Current Affairs",
+    readTime: '3 Min Read',
+    publishedDate: "23 December 2026",
+    isoDate: "2026-12-23T09:00:00+05:30",
+    author: "RAMJI247 IPL Editorial Desk",
+    heroImage: '/images/blog/ramji247ipl-com-2026-12-23-2.webp',
+    heroImageAlt: "Sports franchise executives meeting in a boardroom overlooking a cricket stadium",
+    heroImageCaption: "Editorial illustration of a sports-franchise board meeting overlooking a cricket stadium. It does not depict the actual buyers or a real transaction meeting. event.",
+    heroImageWidth: 1200,
+    heroImageHeight: 900,
+    summary: "Westview Sports has completed its acquisition of Rajasthan Royals, Paarl Royals and Barbados Tridents. Aditya Mittal becomes lead owner and Adar Poonawalla takes 19%.",
+    tableOfContents: [
+      { id: "a-major-change-behind-the-royals-brand", label: "A major change behind the Royals brand" },
+      { id: "what-changes-for-the-franchise", label: "What changes for the franchise?" },
+      { id: "why-the-multi-league-structure-matters", label: "Why the multi-league structure matters" },
+      { id: "key-takeaways", label: "Key Takeaways" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <section id="a-major-change-behind-the-royals-brand" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          A major change behind the Royals brand
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">Rajasthan Royals have officially entered a new ownership chapter. Westview Sports, the sports investment group founded by Aditya Mittal, announced on 23 December that it had completed the acquisition of the Royals group from Manoj Badale and the existing investor consortium.</p>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">The transaction covers Rajasthan Royals in the IPL, Paarl Royals in South Africa’s SA20 and Barbados Tridents in the Caribbean Premier League. Aditya Mittal will take the lead-owner role, while Adar Poonawalla joins the group with a 19% stake.</p>
+      </section>
+      <section id="what-changes-for-the-franchise" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          What changes for the franchise?
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">The ownership announcement is about the organisation’s long-term direction, not an immediate change to the playing squad. The new board includes members of the Mittal family, Adar Poonawalla and Manoj Badale, who will retain a minority interest and remain involved during the transition.</p>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">Westview has described its approach around long-term franchise development, sporting performance and fan relationships. Those priorities will be judged over time through investment in cricket operations, talent development and the experience offered to supporters.</p>
+      </section>
+      <section id="why-the-multi-league-structure-matters" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Why the multi-league structure matters
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">Owning teams in three competitions gives the group a wider international footprint. It also creates opportunities to share expertise in scouting, coaching, commercial partnerships and fan engagement, while each team still has to build a strong identity in its own league.</p>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">For Rajasthan Royals supporters, the key question is what the new era delivers on the field and how it strengthens the club’s connection with Rajasthan. Those answers will emerge over the coming seasons, not from the ownership announcement alone.</p>
+      </section>
+      <section id="key-takeaways" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Key Takeaways
+        </h2>
+        <ul class="list-disc pl-6 text-slate-300 space-y-2">
+          <li>Westview Sports completed the acquisition of Rajasthan Royals on 23 December 2026.</li>
+          <li>The deal also includes Paarl Royals and Barbados Tridents.</li>
+          <li>Aditya Mittal will serve as lead owner.</li>
+          <li>Adar Poonawalla joins the ownership group with a 19% stake.</li>
+        </ul>
+      </section>
+
+      <section id="sources" class="mb-8">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Sources
+        </h2>
+        <ul class="list-disc pl-6 text-slate-300 space-y-2">
+          <li>Official Rajasthan Royals announcement, 23 Dec 2026: <a href="https://www.rajasthanroyals.com/latest-news/rajasthan-royals-acquisition-westview-sports-lead-owner-aditya-mittal" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline">www.rajasthanroyals.com</a></li>
+          <li>Business Standard, 23 Dec 2026: <a href="https://www.business-standard.com/sports/business/aditya-mittal-s-westview-completes-acquisition-of-rajasthan-royals-poonawalla-takes-19-stake-126122300158_1.html" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline">www.business-standard.com</a></li>
+        </ul>
+        <p class="text-xs text-slate-400 italic mt-6 pt-4 border-t border-slate-800">This article is an independent informational sports summary verified against the cited reporting. Please check official tournament boards for any subsequent schedule or squad updates.</p>
+      </section>
+    `
+  },
+  {
+    slug: 'senior-womens-hockey-nationals-kolkata-2026',
+    title: "Senior Women's Hockey Nationals: Regional Teams Keep the Competition Wide Open",
+    shortTitle: "Senior Women's Hockey Nationals: Regional Teams Keep...",
+    metaTitle: "Senior Women's Hockey Nationals: Regional Teams Keep the Com",
+    metaDescription: "Several state teams recorded wins at the Senior Women's National Hockey Championship in Kolkata, showing the depth of competition beyond the top national s",
+    category: "Sports Current Affairs",
+    readTime: '3 Min Read',
+    publishedDate: "22 December 2026",
+    isoDate: "2026-12-22T14:00:00+05:30",
+    author: "RAMJI247 IPL Editorial Desk",
+    heroImage: '/images/blog/ramji247ipl-com-2026-12-22-3.webp',
+    heroImageAlt: "Two women field hockey players contesting possession on a blue pitch",
+    heroImageCaption: "Two women field hockey players contesting possession on a blue pitch; illustrative scene, not a photograph of the championship teams.",
+    heroImageWidth: 345,
+    heroImageHeight: 433,
+    summary: "Several state teams recorded wins at the Senior Women's National Hockey Championship in Kolkata, showing the depth of competition beyond the top national s",
+    tableOfContents: [
+      { id: "match-story-overview", label: "Match & Story Overview" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <section id="match-story-overview" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Match &amp; Story Overview
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">The 16th Hockey India Senior Women National Championship continued in Kolkata with several teams recording important wins during the sixth day of competition on December 21. Manipur, Mizoram, Assam and Chandigarh were among the sides to finish the day with victories.</p>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">The national championship is an important platform for players who want to make a mark beyond their state teams. It gives coaches a chance to assess emerging talent, while players get the opportunity to compete against opponents with different styles and levels of experience.</p>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">Domestic tournaments matter because the national pool cannot be built only around a small group of familiar names. Consistent performances at state and national level help widen the selection picture and create healthy competition for places.</p>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">For teams, tournament progress often depends on basics: keeping defensive shape, making clean passes under pressure and converting circle entries into scoring chances. A strong start can help, but concentration across the full match is what separates a good performance from a result.</p>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">The competition in Kolkata also gives younger players exposure to a higher-pressure environment. Learning to recover after conceding a goal, manage the final minutes and stay disciplined against stronger opponents can be as valuable as the result itself.</p>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">Women&#x27;s hockey in India has grown through a combination of national-team visibility and domestic development. Championships like this connect those two levels by giving more players a competitive stage.</p>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">As the tournament continues, attention will remain on which teams can maintain consistency and which individuals can turn strong performances into opportunities at the next level. For aspiring players, every match is a chance to be noticed.</p>
+      </section>
+
+      <section id="sources" class="mb-8">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Sources
+        </h2>
+        <ul class="list-disc pl-6 text-slate-300 space-y-2">
+          <li>IANS, 21 December 2026: <a href="https://ianslive.in/category/Sports/1" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline">ianslive.in</a></li>
+        </ul>
+        <p class="text-xs text-slate-400 italic mt-6 pt-4 border-t border-slate-800">This article is an independent informational sports summary verified against the cited reporting. Please check official tournament boards for any subsequent schedule or squad updates.</p>
+      </section>
+    `
+  },
+  {
+    slug: 'indian-wrestling-nationals-zagreb-ranking-series-2027',
+    title: "Indian Wrestlers Earn Zagreb Ranking Series Places at Senior Nationals",
+    shortTitle: "Indian Wrestlers Earn Zagreb Ranking Series Places...",
+    metaTitle: "Indian Wrestlers Earn Zagreb Ranking Series Places at Senior",
+    metaDescription: "Manisha Bhanwala, Antim Panghal, Neelam Sirohi and Nishu won national titles and secured places at the Zagreb Ranking Series event in February.",
+    category: "Sports Current Affairs",
+    readTime: '3 Min Read',
+    publishedDate: "22 December 2026",
+    isoDate: "2026-12-22T09:00:00+05:30",
+    author: "RAMJI247 IPL Editorial Desk",
+    heroImage: '/images/blog/ramji247ipl-com-2026-12-22-4.webp',
+    heroImageAlt: "Two women wrestlers competing on a mat during a national championship",
+    heroImageCaption: "Two women wrestlers competing on a mat during a national championship; illustrative scene, not a photograph of named athletes.",
+    heroImageWidth: 345,
+    heroImageHeight: 433,
+    summary: "Manisha Bhanwala, Antim Panghal, Neelam Sirohi and Nishu won national titles and secured places at the Zagreb Ranking Series event in February.",
+    tableOfContents: [
+      { id: "match-story-overview", label: "Match & Story Overview" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <section id="match-story-overview" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Match &amp; Story Overview
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">Manisha Bhanwala, Antim Panghal, Neelam Sirohi and Nishu were among the wrestlers who won titles at the Senior National Championships in Varanasi. Their results also secured places at the Zagreb Ranking Series event in Croatia in February.</p>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">The selection pathway gives the national championships added importance. Wrestlers are not only competing for domestic recognition; they are also trying to earn opportunities on the international circuit.</p>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">Manisha Bhanwala, a world champion, continued her strong run by winning her national title. Antim Panghal, a World Championships medallist, also secured gold while competing in the non-Olympic 55kg category.</p>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">Neelam Sirohi and Nishu were among the other title winners.</p>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">Ranking Series tournaments allow wrestlers to test themselves against international opponents and build competitive experience. February&#x27;s event in Croatia will provide a different environment from a domestic competition, with travel, styles and match tempo all testing preparation.</p>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">The Wrestling Federation of India is also reportedly moving towards ending trial exemptions and discouraging frequent switches between Olympic and non-Olympic weight categories. The stated direction is to place greater emphasis on current performance and fitness.</p>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">Such changes can affect established names as well as younger wrestlers. A transparent selection process is important as athletes begin planning for the Los Angeles 2028 Olympic cycle.</p>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">The national championships have offered a snapshot of depth across weight categories. The next step is to convert domestic form into strong international performances. For the wrestlers who have qualified, Zagreb is an opportunity to measure progress.</p>
+      </section>
+
+      <section id="sources" class="mb-8">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Sources
+        </h2>
+        <ul class="list-disc pl-6 text-slate-300 space-y-2">
+          <li>India Today, 22 December 2026: <a href="https://www.indiatoday.in/amp/sports/other-sports/story/national-wrestling-championships-manisha-antim-neelam-nishu-secure-zagreb-berths-3066337-2026-12-22" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline">www.indiatoday.in</a></li>
+          <li>Times of India: <a href="https://timesofindia.indiatimes.com/sports/more-sports/wrestling/wrestling-federation-of-india-ends-trial-exemptions-bars-weight-category-switches/articleshow/136926150.cms" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline">timesofindia.indiatimes.com</a></li>
+        </ul>
+        <p class="text-xs text-slate-400 italic mt-6 pt-4 border-t border-slate-800">This article is an independent informational sports summary verified against the cited reporting. Please check official tournament boards for any subsequent schedule or squad updates.</p>
+      </section>
+    `
+  },
+  {
     slug: 'ipl-2027-player-workload-withdrawals-squad-planning',
     title: "IPL 2027 Squad Planning Gets Complicated as Player Workload and League Choices Make Headlines",
     shortTitle: "IPL 2027 Squad Planning Gets Complicated as Player...",
