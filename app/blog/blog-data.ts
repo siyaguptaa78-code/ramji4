@@ -22,6 +22,173 @@ export interface BlogPost {
 
 export const RAMJI4_BLOG_POSTS: BlogPost[] = [
   {
+    slug: 'abhishek-sharma-41-t20i-appearances-2026-record',
+    title: "Abhishek Sharma Equals T20I Appearance Record in a Busy Year for India",
+    shortTitle: "Abhishek Sharma Equals T20I Appearance Record in a...",
+    metaTitle: "Abhishek Sharma Equals Record with 41 T20I Appearances in 2026",
+    metaDescription: "Abhishek Sharma played his 41st T20I of 2026 against Sri Lanka, equalling the calendar-year appearance record ahead of the Pune series finale.",
+    category: "Sports Current Affairs",
+    readTime: '3 Min Read',
+    publishedDate: "26 December 2026",
+    isoDate: "2026-12-26T14:00:00+05:30",
+    author: "RAMJI247 IPL Editorial Desk",
+    heroImage: '/images/blog/ramji247ipl-com-2026-12-26-1.webp',
+    heroImageAlt: "Illustrative Indian batter in orange cricket kit walking onto a stadium field",
+    heroImageCaption: "Editorial cricket illustration representing an India batter; not a photograph of Abhishek Sharma.",
+    heroImageWidth: 355,
+    heroImageHeight: 444,
+    summary: "Abhishek Sharma played his 41st T20I of 2026 against Sri Lanka, equalling the calendar-year appearance record ahead of the Pune series finale.",
+    tableOfContents: [
+      { id: "story-visual", label: "Story visual" },
+      { id: "a-record-reached-during-a-short-stay-at-", label: "A record reached during a short stay at the crease" },
+      { id: "a-chance-to-stand-alone", label: "A chance to stand alone" },
+      { id: "why-workload-is-part-of-the-story", label: "Why workload is part of the story" },
+      { id: "key-takeaways", label: "Key Takeaways" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <section id="story-visual" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Story visual
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">Editorial cricket illustration representing an India batter; not a photograph of Abhishek Sharma.</p>
+      </section>
+      <section id="a-record-reached-during-a-short-stay-at-" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          A record reached during a short stay at the crease
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">Abhishek Sharma equalled the record for the most men’s T20I appearances in a calendar year when he played against Sri Lanka in Cuttack. It was his 41st T20I of 2026, matching the mark set by Indonesia’s Ferdinando Banunaek, Danilson Hawoe and Dharma Kesuma in 2025.</p>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">The milestone came on a night when Abhishek scored only two runs. It is a useful reminder that a player’s workload and availability can create records even when an individual match does not produce a big score.</p>
+      </section>
+      <section id="a-chance-to-stand-alone" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          A chance to stand alone
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">India’s third and final T20I against Sri Lanka is scheduled for December 27 in Pune. If selected, Abhishek can become the first player to reach 42 T20I appearances in a calendar year.</p>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">He is also close to other six-hitting milestones in 2026, according to match coverage. His attacking role at the top of the order has made him one of India’s busiest short-format players.</p>
+      </section>
+      <section id="why-workload-is-part-of-the-story" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Why workload is part of the story
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">Calendar-year appearance records are shaped by bilateral series, multi-team tournaments and team selection.</p>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">They also raise a broader question about how teams balance continuity with rest, especially for players who feature across formats and leagues.</p>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">For a franchise batter, consistent international opportunities can build confidence and experience. The challenge is to maintain fitness and decision-making through a crowded schedule, not simply to add matches to a record list.</p>
+      </section>
+      <section id="key-takeaways" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Key Takeaways
+        </h2>
+        <ul class="list-disc pl-6 text-slate-300 space-y-2">
+          <li>Abhishek Sharma played his 41st T20I of 2026 against Sri Lanka in Cuttack.</li>
+          <li>He equalled the calendar-year record held by three Indonesian players from 2025.</li>
+          <li>India’s final T20I against Sri Lanka is scheduled for December 27 in Pune.</li>
+        </ul>
+      </section>
+
+      <section id="sources" class="mb-8">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Sources
+        </h2>
+        <ul class="list-disc pl-6 text-slate-300 space-y-2">
+          <li>Use the original reporting below to verify facts and check for later updates before publishing.: <a href="https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/abhishek-sharma-creates-history-equals-world-record-in-cuttack-despite-two-run-outing/articleshow/137032045.cms" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline">timesofindia.indiatimes.com</a></li>
+          <li>Times of India – Appearance record and milestones: <a href="https://ianslive.in/index.php?param=news%2F-624441" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline">ianslive.in</a></li>
+        </ul>
+        <p class="text-xs text-slate-400 italic mt-6 pt-4 border-t border-slate-800">This article is an independent informational sports summary verified against the cited reporting. Please check official tournament boards for any subsequent schedule or squad updates.</p>
+      </section>
+    `
+  },
+  {
+    slug: 'shreyanka-patil-five-sixes-womens-list-a-record',
+    title: "Shreyanka Patil Hits Five Straight Sixes and Sets Women’s List A Record",
+    shortTitle: "Shreyanka Patil Hits Five Straight Sixes and Sets...",
+    metaTitle: "Shreyanka Patil Scores 31 in an Over to Set Women’s List A Record",
+    metaDescription: "Shreyanka Patil smashed five sixes in an over and scored 124 off 59 balls as Karnataka beat Tripura by 170 runs in the Senior Women’s One-Day Trophy.",
+    category: "Sports Current Affairs",
+    readTime: '3 Min Read',
+    publishedDate: "26 December 2026",
+    isoDate: "2026-12-26T09:00:00+05:30",
+    author: "RAMJI247 IPL Editorial Desk",
+    heroImage: '/images/blog/ramji247ipl-com-2026-12-26-2.webp',
+    heroImageAlt: "Illustrative women’s cricket batter playing an attacking lofted shot",
+    heroImageCaption: "Editorial cricket illustration; not an actual photograph of Shreyanka Patil’s record innings.",
+    heroImageWidth: 354,
+    heroImageHeight: 444,
+    summary: "Shreyanka Patil smashed five sixes in an over and scored 124 off 59 balls as Karnataka beat Tripura by 170 runs in the Senior Women’s One-Day Trophy.",
+    tableOfContents: [
+      { id: "story-visual", label: "Story visual" },
+      { id: "a-record-breaking-over-in-jaipur", label: "A record-breaking over in Jaipur" },
+      { id: "a-century-that-changed-the-innings", label: "A century that changed the innings" },
+      { id: "a-timely-reminder-of-her-all-round-value", label: "A timely reminder of her all-round value" },
+      { id: "key-takeaways", label: "Key Takeaways" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <section id="story-visual" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Story visual
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">Editorial cricket illustration; not an actual photograph of Shreyanka Patil’s record innings.</p>
+      </section>
+      <section id="a-record-breaking-over-in-jaipur" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          A record-breaking over in Jaipur
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">Shreyanka Patil produced one of the most explosive innings in women’s domestic cricket, scoring 124 from 59 balls for Karnataka against Tripura in the Senior Women’s One-Day Trophy.</p>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">The highlight came in the 48th over at Jaipur’s Sawai Mansingh Stadium. Patil hit the first five deliveries from off-spinner Annapurna Das for six, then took a single from the final ball. The 31-run over set a new record in women’s List A cricket.</p>
+      </section>
+      <section id="a-century-that-changed-the-innings" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          A century that changed the innings
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">Patil reached her hundred from only 53 balls and finished with 13 fours and eight sixes. She came in at No. 7 and helped Karnataka build a huge total of 367 for eight.</p>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">The innings was not her only contribution. Patil also took two wickets for 41 runs as Tripura were restricted to 197 for nine. Karnataka completed a 170-run win, and Patil was named Player of the Match.</p>
+      </section>
+      <section id="a-timely-reminder-of-her-all-round-value" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          A timely reminder of her all-round value
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">The 24-year-old has also been a regular performer for Royal Challengers Bengaluru. Her domestic form is particularly notable after a period affected by injuries and a spell outside India’s squads.</p>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">A single innings does not decide future selection, but performances like this strengthen a player’s case. Patil’s combination of power hitting and useful spin makes her a valuable all-round option in the shorter formats.</p>
+      </section>
+      <section id="key-takeaways" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Key Takeaways
+        </h2>
+        <ul class="list-disc pl-6 text-slate-300 space-y-2">
+          <li>Patil scored 124 off 59 balls, including eight sixes and 13 fours.</li>
+          <li>She hit five consecutive sixes in the 48th over to score 31 runs.</li>
+          <li>Karnataka beat Tripura by 170 runs after posting 367/8.</li>
+        </ul>
+      </section>
+
+      <section id="sources" class="mb-8">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Sources
+        </h2>
+        <ul class="list-disc pl-6 text-slate-300 space-y-2">
+          <li>Use the original reporting below to verify facts and check for later updates before publishing.: <a href="https://www.wisden.com/cricket-news/31-runs-in-an-over-shreyanka-patil-sets-list-a-record-in-sensational-ton" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline">www.wisden.com</a></li>
+          <li>Wisden – Record and innings details: <a href="https://www.hindustantimes.com/cricket/shreyanka-patil-smashes-5-sixes-in-an-over-sets-world-record-in-match-winning-blitz-101798257854090.html" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline">www.hindustantimes.com</a></li>
+        </ul>
+        <p class="text-xs text-slate-400 italic mt-6 pt-4 border-t border-slate-800">This article is an independent informational sports summary verified against the cited reporting. Please check official tournament boards for any subsequent schedule or squad updates.</p>
+      </section>
+    `
+  },
+  {
     slug: 'haris-rauf-psl-local-player-pay-gap-2026',
     title: "Haris Rauf Raises a Bigger PSL Question: Are Local Players Sharing the League’s Growth?",
     shortTitle: "Haris Rauf Raises a Bigger PSL Question: Are Local...",
