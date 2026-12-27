@@ -22,6 +22,178 @@ export interface BlogPost {
 
 export const RAMJI4_BLOG_POSTS: BlogPost[] = [
   {
+    slug: 'lr-srihari-five-wins-athens-of-the-east-gm-madurai-2026',
+    title: "L.R. Srihari’s Five-in-a-Row Run Puts Him in Sole Lead at Madurai Grandmaster Tournament",
+    shortTitle: "L.R. Srihari’s Five-in-a-Row Run Puts Him in Sole...",
+    metaTitle: "L.R. Srihari Wins Five Straight at Athens of the East Grandmaster Tournament",
+    metaDescription: "Grandmaster L.R. Srihari won his first five games at the 6th Athens of the East International GM tournament in Madurai to take the sole lead.",
+    category: "Sports News",
+    readTime: '3 Min Read',
+    publishedDate: "27 December 2026",
+    isoDate: "2026-12-27T14:00:00+05:30",
+    author: "RAMJI247 IPL Editorial Desk",
+    heroImage: '/images/blog/ramji247ipl-com-2026-12-27-1.webp',
+    heroImageAlt: "Illustrative image of a chess player studying a tournament position",
+    heroImageCaption: "Editorial chess illustration; it is not a photograph of Grandmaster L.R. Srihari.",
+    heroImageWidth: 383,
+    heroImageHeight: 383,
+    summary: "Grandmaster L.R. Srihari won his first five games at the 6th Athens of the East International GM tournament in Madurai to take the sole lead.",
+    tableOfContents: [
+      { id: "five-rounds-five-wins", label: "Five rounds, five wins" },
+      { id: "a-test-of-consistency-over-ten-rounds", label: "A test of consistency over ten rounds" },
+      { id: "why-the-endgame-win-matters", label: "Why the endgame win matters" },
+      { id: "the-next-rounds-will-decide-the-story", label: "The next rounds will decide the story" },
+      { id: "key-takeaways", label: "Key Takeaways" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <section id="five-rounds-five-wins" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Five rounds, five wins
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">Grandmaster L.R. Srihari has made a strong start at the 6th Athens of the East International Grandmaster tournament in Madurai, winning each of his first five games.</p>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">His fifth victory came against West Bengal’s Bivor Adak. Srihari handled the endgame well and maintained his position at the top of the standings, half a point ahead of Vietnam Grandmaster Nguyen Duc Hoa after that round.</p>
+      </section>
+      <section id="a-test-of-consistency-over-ten-rounds" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          A test of consistency over ten rounds
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">The tournament is being held in Madurai from December 22 to 31 and features a strong international field. With ten rounds on the schedule, a perfect start is valuable, but it also brings the challenge of maintaining concentration over several more games.</p>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">Chess tournaments reward patience as much as calculation. Players must recover quickly from long games, prepare for different opponents and avoid letting one difficult position affect the next round.</p>
+      </section>
+      <section id="why-the-endgame-win-matters" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Why the endgame win matters
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">The fifth-round report noted that Srihari reached a superior endgame in a materially balanced position. That kind of result often comes from small improvements rather than a single dramatic tactic.</p>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">Converting a slight advantage requires accuracy and discipline. It is a useful sign of form for a player who is trying to stay ahead of a field containing experienced grandmasters and international masters.</p>
+      </section>
+      <section id="the-next-rounds-will-decide-the-story" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          The next rounds will decide the story
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">A five-win streak gives Srihari momentum, but the tournament remains unfinished. The chasing group is close enough that one draw or loss could change the standings.</p>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">For chess followers in Tamil Nadu, his run is an encouraging local story. The focus now is simple: keep the quality of play high and take each round on its own terms.</p>
+      </section>
+      <section id="key-takeaways" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Key Takeaways
+        </h2>
+        <ul class="list-disc pl-6 text-slate-300 space-y-2">
+          <li>L.R. Srihari won his first five games at the 6th Athens of the East International GM tournament.</li>
+          <li>He defeated West Bengal’s Bivor Adak in the fifth round.</li>
+          <li>Vietnam Grandmaster Nguyen Duc Hoa was half a point behind after that round.</li>
+          <li>The ten-round tournament is being held in Madurai from December 22 to 31.</li>
+        </ul>
+      </section>
+
+      <section id="sources" class="mb-8">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Sources
+        </h2>
+        <ul class="list-disc pl-6 text-slate-300 space-y-2">
+          <li>Checkmate Daily, round-five report: <a href="https://checkmatedaily.com/6th-athens-of-the-east-gm-2026-round-5-report/" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline">checkmatedaily.com</a></li>
+          <li>IANS report, 26 December 2026: <a href="https://www.thehawk.in/news/sports/fifth-win-in-a-row-for-srihari-in-athens-of-the-east-international-grandmaster-chess" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline">www.thehawk.in</a></li>
+          <li>Tournament organiser reference Publishing and on-page SEO notes Keep the headline and SEO title aligned with the actual story. Add one or two relevant internal links to related sports coverage, use a descriptive image filename, and add Article structured data with the correct headline, author, image, datePublished and dateModified. Do not add unsupported statistics or keyword-stuff the text. Recheck live standings, schedules and team selections before publication.: <a href="https://www.chess-results.com/" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline">www.chess-results.com</a></li>
+        </ul>
+        <p class="text-xs text-slate-400 italic mt-6 pt-4 border-t border-slate-800">This article is an independent informational sports summary verified against the cited reporting. Please check official tournament boards for any subsequent schedule or squad updates.</p>
+      </section>
+    `
+  },
+  {
+    slug: 'roshibina-devi-wushu-gold-medal-rru-championship-2026',
+    title: "Roshibina Devi to Have a Wushu Gold Medal Named in Her Honour at Rashtriya Raksha University",
+    shortTitle: "Roshibina Devi to Have a Wushu Gold Medal Named in...",
+    metaTitle: "Roshibina Devi Honour: RRU to Institute Wushu Gold Medal in Her Name",
+    metaDescription: "Rashtriya Raksha University will institute a Wushu gold medal in Naorem Roshibina Devi’s name during a championship featuring 1,601 athletes from 139 universities.",
+    category: "Sports News",
+    readTime: '3 Min Read',
+    publishedDate: "27 December 2026",
+    isoDate: "2026-12-27T09:00:00+05:30",
+    author: "RAMJI247 IPL Editorial Desk",
+    heroImage: '/images/blog/ramji247ipl-com-2026-12-27-2.webp',
+    heroImageAlt: "Illustrative image of a female Wushu athlete in a competition stance",
+    heroImageCaption: "Editorial martial-arts illustration; it is not a photograph of Naorem Roshibina Devi or the RRU championship.",
+    heroImageWidth: 382,
+    heroImageHeight: 383,
+    summary: "Rashtriya Raksha University will institute a Wushu gold medal in Naorem Roshibina Devi’s name during a championship featuring 1,601 athletes from 139 universities.",
+    tableOfContents: [
+      { id: "a-lasting-recognition-for-an-indian-wush", label: "A lasting recognition for an Indian Wushu name" },
+      { id: "a-large-university-championship-in-gujar", label: "A large university championship in Gujarat" },
+      { id: "more-opportunities-beyond-the-university", label: "More opportunities beyond the university arena" },
+      { id: "why-the-honour-matters", label: "Why the honour matters" },
+      { id: "key-takeaways", label: "Key Takeaways" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <section id="a-lasting-recognition-for-an-indian-wush" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          A lasting recognition for an Indian Wushu name
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">Naorem Roshibina Devi is set to receive a special form of recognition from Rashtriya Raksha University in Gujarat. The university has announced that it will institute a gold medal in her name, acknowledging her contribution to Indian Wushu.</p>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">Roshibina is an Arjuna Award-winning athlete and an RRU student. The announcement was made during the inauguration of the All-India Inter-University Wushu Championship 2026–27.</p>
+      </section>
+      <section id="a-large-university-championship-in-gujar" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          A large university championship in Gujarat
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">The six-day competition is being held from December 25 to 30 and has drawn 1,601 athletes representing 139 universities across 24 States and Union Territories.</p>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">Events include Sanda, the full-contact combat discipline, and Taolu, which focuses on forms and routines. The scale of participation shows how university sport can create a pathway for athletes who may otherwise struggle to find regular high-level competition.</p>
+      </section>
+      <section id="more-opportunities-beyond-the-university" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          More opportunities beyond the university arena
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">RRU also announced plans to host a separate Wushu event for personnel from India’s national security and police organisations. The idea is to create another competitive platform and strengthen links between sporting institutions and public-service organisations.</p>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">Such initiatives can help widen participation, but their success will depend on sustained support, coaching access and opportunities for athletes to compete beyond a single championship.</p>
+      </section>
+      <section id="why-the-honour-matters" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Why the honour matters
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">Naming a medal after a successful athlete can connect future competitors with the people who helped build their sport. It gives young participants a reminder that Indian Wushu has role models and a growing competitive structure.</p>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">For the athletes competing in Gandhinagar, the immediate focus remains on their own performances. But the honour announced in Roshibina’s name gives this year’s championship an additional story to remember.</p>
+      </section>
+      <section id="key-takeaways" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Key Takeaways
+        </h2>
+        <ul class="list-disc pl-6 text-slate-300 space-y-2">
+          <li>Rashtriya Raksha University announced a gold medal in the name of Arjuna Award-winning Wushu athlete Naorem Roshibina Devi.</li>
+          <li>The All-India Inter-University Wushu Championship runs from December 25 to 30, 2026.</li>
+          <li>The event has brought together 1,601 athletes from 139 universities across 24 States and Union Territories.</li>
+          <li>RRU also announced plans for a Wushu event for national security and police organisations.</li>
+        </ul>
+      </section>
+
+      <section id="sources" class="mb-8">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Sources
+        </h2>
+        <ul class="list-disc pl-6 text-slate-300 space-y-2">
+          <li>Press Information Bureau / Ministry of Home Affairs, 26 December 2026: <a href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355513&amp;lang=2&amp;reg=48" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline">www.pib.gov.in</a></li>
+          <li>IANS report on the announcement: <a href="https://www.nevadaindian.com/desi/newsdetail.asp?id=1253771" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline">www.nevadaindian.com</a></li>
+          <li>Rashtriya Raksha University Publishing and on-page SEO notes Keep the headline and SEO title aligned with the actual story. Add one or two relevant internal links to related sports coverage, use a descriptive image filename, and add Article structured data with the correct headline, author, image, datePublished and dateModified. Do not add unsupported statistics or keyword-stuff the text. Recheck live standings, schedules and team selections before publication.: <a href="https://rru.ac.in/" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline">rru.ac.in</a></li>
+        </ul>
+        <p class="text-xs text-slate-400 italic mt-6 pt-4 border-t border-slate-800">This article is an independent informational sports summary verified against the cited reporting. Please check official tournament boards for any subsequent schedule or squad updates.</p>
+      </section>
+    `
+  },
+  {
     slug: 'abhishek-sharma-41-t20i-appearances-2026-record',
     title: "Abhishek Sharma Equals T20I Appearance Record in a Busy Year for India",
     shortTitle: "Abhishek Sharma Equals T20I Appearance Record in a...",
