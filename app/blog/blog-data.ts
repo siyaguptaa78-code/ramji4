@@ -22,6 +22,179 @@ export interface BlogPost {
 
 export const RAMJI4_BLOG_POSTS: BlogPost[] = [
   {
+    slug: 'vaishali-vantika-india-fide-world-rapid-championship-2026',
+    title: "Vaishali and Vantika Keep India’s Hopes Alive at the FIDE World Rapid Championship",
+    shortTitle: "Vaishali and Vantika Keep India’s Hopes Alive at the...",
+    metaTitle: "Vaishali and Vantika in Contention at FIDE World Rapid 2026",
+    metaDescription: "Indian players R. Vaishali and Vantika Agrawal remained in contention after the opening rounds of the FIDE World Rapid Championship in Istanbul.",
+    category: "Sports News",
+    readTime: '3 Min Read',
+    publishedDate: "28 December 2026",
+    isoDate: "2026-12-28T14:00:00+05:30",
+    author: "RAMJI247 IPL Editorial Desk",
+    heroImage: '/images/blog/ramji247ipl-com-2026-12-28-1.webp',
+    heroImageAlt: "Young woman chess player concentrating over a tournament board",
+    heroImageCaption: "Generic AI-generated chess illustration; not a photograph of Vaishali, Vantika or the Istanbul championship.",
+    heroImageWidth: 384,
+    heroImageHeight: 385,
+    summary: "Indian players R. Vaishali and Vantika Agrawal remained in contention after the opening rounds of the FIDE World Rapid Championship in Istanbul.",
+    tableOfContents: [
+      { id: "indian-players-stay-within-reach", label: "Indian players stay within reach" },
+      { id: "vaishali-s-run-and-a-hard-fought-draw", label: "Vaishali’s run and a hard-fought draw" },
+      { id: "a-young-indian-name-attracts-attention", label: "A young Indian name attracts attention" },
+      { id: "the-final-rounds-decide-the-story", label: "The final rounds decide the story" },
+      { id: "key-takeaways", label: "Key Takeaways" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <section id="indian-players-stay-within-reach" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Indian players stay within reach
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">India’s R. Vaishali and Vantika Agrawal made a competitive start at the FIDE World Rapid Championship in Istanbul, staying close to the leading group after the opening day of the women’s event.</p>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">The leaders had four points from four rounds, leaving the Indian players only half a point behind. With several rounds still to play, the standings remained open.</p>
+      </section>
+      <section id="vaishali-s-run-and-a-hard-fought-draw" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Vaishali’s run and a hard-fought draw
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">Vaishali began with three consecutive wins before being held to a draw by Uzbekistan’s Women’s International Master Nilufarkhon Imomkuzieva. The result was notable because of the rating gap between the players, but it also showed how difficult rapid chess can be when opponents have limited time to calculate.</p>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">Vantika also remained in the chasing group as the tournament moved into its decisive phase.</p>
+      </section>
+      <section id="a-young-indian-name-attracts-attention" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          A young Indian name attracts attention
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">The event also brought attention to 12-year-old Charvi Anilkumar. Her presence among the competitors added another Indian storyline to a championship featuring many of the world’s leading rapid players.</p>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">Young players benefit from facing elite opposition because the experience exposes them to different styles, time pressure and preparation methods.</p>
+      </section>
+      <section id="the-final-rounds-decide-the-story" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          The final rounds decide the story
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">Rapid chess rewards quick calculation, but consistency is just as important. A player must recover quickly after a difficult game and avoid losing focus across a packed schedule.</p>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">The final rounds on December 28 offered Vaishali and Vantika a chance to close the gap. The final standings depended on how they handled the remaining games.</p>
+      </section>
+      <section id="key-takeaways" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Key Takeaways
+        </h2>
+        <ul class="list-disc pl-6 text-slate-300 space-y-2">
+          <li>Vaishali and Vantika Agrawal remained within half a point of the women’s leaders after the opening day in Istanbul.</li>
+          <li>The women’s leaders had four points from four rounds.</li>
+          <li>Vaishali won her first three games before drawing her fourth against Uzbekistan’s Nilufarkhon Imomkuzieva.</li>
+          <li>The rapid championship’s final rounds were scheduled for December 28.</li>
+        </ul>
+      </section>
+
+      <section id="sources" class="mb-8">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Sources
+        </h2>
+        <ul class="list-disc pl-6 text-slate-300 space-y-2">
+          <li>FIDE official Day 2 report: <a href="https://www.fide.com/fide-world-rapid-championship-2026-day-2-15-year-old-im-khagan-ahmad-leads-the-open-lagno-dominates-the-women/" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline">www.fide.com</a></li>
+          <li>The Indian Express report: <a href="https://indianexpress.com/article/sports/chess/world-rapid-championship-vaishali-vantika-charvi-uzbek-players-11022141/" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline">indianexpress.com</a></li>
+          <li>FIDE official website: <a href="https://www.fide.com/" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline">www.fide.com</a></li>
+        </ul>
+        <p class="text-xs text-slate-400 italic mt-6 pt-4 border-t border-slate-800">This article is an independent informational sports summary verified against the cited reporting. Please check official tournament boards for any subsequent schedule or squad updates.</p>
+      </section>
+    `
+  },
+  {
+    slug: 'lovlina-borgohain-assam-youth-games-2027-brand-ambassador',
+    title: "Lovlina Borgohain to Lead the Spotlight as Assam Youth Games 2027 Brand Ambassador",
+    shortTitle: "Lovlina Borgohain to Lead the Spotlight as Assam...",
+    metaTitle: "Lovlina Borgohain Named Brand Ambassador for Assam Youth Games 2027",
+    metaDescription: "Olympic medallist Lovlina Borgohain is the brand ambassador for Assam Youth Games 2027, scheduled from January 18 to 25 across six districts and 39 events.",
+    category: "Sports News",
+    readTime: '3 Min Read',
+    publishedDate: "28 December 2026",
+    isoDate: "2026-12-28T09:00:00+05:30",
+    author: "RAMJI247 IPL Editorial Desk",
+    heroImage: '/images/blog/ramji247ipl-com-2026-12-28-2.webp',
+    heroImageAlt: "Indian woman boxer training in a boxing ring with gloves raised",
+    heroImageCaption: "Generic AI-generated boxing illustration; not a photograph of Lovlina Borgohain.",
+    heroImageWidth: 385,
+    heroImageHeight: 385,
+    summary: "Olympic medallist Lovlina Borgohain is the brand ambassador for Assam Youth Games 2027, scheduled from January 18 to 25 across six districts and 39 events.",
+    tableOfContents: [
+      { id: "an-olympic-medallist-becomes-a-face-of-y", label: "An Olympic medallist becomes a face of youth sport" },
+      { id: "a-multi-district-sporting-programme", label: "A multi-district sporting programme" },
+      { id: "why-grassroots-competitions-matter", label: "Why grassroots competitions matter" },
+      { id: "the-next-step-is-delivery", label: "The next step is delivery" },
+      { id: "key-takeaways", label: "Key Takeaways" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <section id="an-olympic-medallist-becomes-a-face-of-y" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          An Olympic medallist becomes a face of youth sport
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">Assam has chosen one of its most recognisable sporting names to help promote its next generation of athletes.</p>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">Olympic medallist Lovlina Borgohain has been named brand ambassador for the second edition of the Assam Youth Games 2027.</p>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">The event was launched in Dibrugarh, where organisers also unveiled the official mascot, theme song, mobile application and Games kit.</p>
+      </section>
+      <section id="a-multi-district-sporting-programme" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          A multi-district sporting programme
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">The Games are scheduled to run from January 18 to 25, 2027, with 39 sporting events planned across six districts: Dibrugarh, Tinsukia, Duliajan, Naharkatia, Chabua and Sivasagar.</p>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">The multi-district format is intended to widen participation and bring competition closer to athletes outside the state’s biggest centres.</p>
+      </section>
+      <section id="why-grassroots-competitions-matter" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Why grassroots competitions matter
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">Large international events often begin with opportunities at school, district and state level. Youth competitions help identify promising athletes, expose them to structured coaching and give them experience of performing under pressure.</p>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">Assam’s organisers have presented the Games as a way to strengthen the sporting ecosystem and create a pathway for talent from towns and smaller communities.</p>
+      </section>
+      <section id="the-next-step-is-delivery" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          The next step is delivery
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">An event announcement creates excitement, but the long-term impact depends on how well competitions are organised, how safely athletes are supported and whether talented participants receive opportunities after the Games.</p>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">With Lovlina as ambassador and a wide programme planned, the focus now shifts to preparation across the host districts.</p>
+      </section>
+      <section id="key-takeaways" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Key Takeaways
+        </h2>
+        <ul class="list-disc pl-6 text-slate-300 space-y-2">
+          <li>Lovlina Borgohain has been named brand ambassador for the second Assam Youth Games.</li>
+          <li>The Games are scheduled from January 18 to 25, 2027.</li>
+          <li>The programme includes 39 sporting events across six districts of Assam.</li>
+          <li>The launch also featured the mascot, theme song, mobile app and Games kit.</li>
+        </ul>
+      </section>
+
+      <section id="sources" class="mb-8">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Sources
+        </h2>
+        <ul class="list-disc pl-6 text-slate-300 space-y-2">
+          <li>The Tribune report: <a href="https://www.tribuneindia.com/news/sports/lovlina-borgohain-named-brand-ambassador-as-assam-youth-games-2027-launched-in-dibrugarh/amp/" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline">www.tribuneindia.com</a></li>
+          <li>Economic Times SportsWorld: <a href="https://sports.economictimes.indiatimes.com/news/federations-bodies/assam-youth-games-2027-unveiled-in-dibrugarh-with-lovlina-borgohain-as-brand-ambassador/137098118" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline">sports.economictimes.indiatimes.com</a></li>
+          <li>Assam Youth Games details: <a href="https://currentaffairs.adda247.com/assam-youth-games-2027-lovlina-borgohain-named-brand-ambassador/" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline">currentaffairs.adda247.com</a></li>
+        </ul>
+        <p class="text-xs text-slate-400 italic mt-6 pt-4 border-t border-slate-800">This article is an independent informational sports summary verified against the cited reporting. Please check official tournament boards for any subsequent schedule or squad updates.</p>
+      </section>
+    `
+  },
+  {
     slug: 'lr-srihari-five-wins-athens-of-the-east-gm-madurai-2026',
     title: "L.R. Srihari’s Five-in-a-Row Run Puts Him in Sole Lead at Madurai Grandmaster Tournament",
     shortTitle: "L.R. Srihari’s Five-in-a-Row Run Puts Him in Sole...",
