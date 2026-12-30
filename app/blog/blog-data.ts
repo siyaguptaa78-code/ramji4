@@ -22,6 +22,166 @@ export interface BlogPost {
 
 export const RAMJI4_BLOG_POSTS: BlogPost[] = [
   {
+    slug: 'harmilan-bains-wwe-tryouts-asian-games-medallist',
+    title: "Asian Games Medallist Harmilan Bains Earns WWE Tryout Opportunity",
+    shortTitle: "Asian Games Medallist Harmilan Bains Earns WWE...",
+    metaTitle: "Harmilan Bains Selected for WWE Tryouts After Asian Games Success",
+    metaDescription: "Asian Games double silver medallist Harmilan Bains has announced her selection for WWE tryouts, exploring a new path beyond middle-distance athletics.",
+    category: "Sports News",
+    readTime: '3 Min Read',
+    publishedDate: "29 December 2026",
+    isoDate: "2026-12-29T14:00:00+05:30",
+    author: "RAMJI247 IPL Editorial Desk",
+    heroImage: '/images/blog/ramji247ipl-com-2026-12-29-1.webp',
+    heroImageAlt: "Editorial illustration of an Indian female athlete entering a professional wrestling arena",
+    heroImageCaption: "AI-generated editorial illustration; it is not Harmilan Bains and does not represent an official WWE event.",
+    heroImageWidth: 393,
+    heroImageHeight: 394,
+    summary: "Asian Games double silver medallist Harmilan Bains has announced her selection for WWE tryouts, exploring a new path beyond middle-distance athletics.",
+    tableOfContents: [
+      { id: "a-new-direction-for-an-indian-athletics-", label: "A new direction for an Indian athletics name" },
+      { id: "from-the-track-to-the-wrestling-ring", label: "From the track to the wrestling ring" },
+      { id: "what-a-tryout-means", label: "What a tryout means" },
+      { id: "a-demanding-transition", label: "A demanding transition" },
+      { id: "key-takeaways", label: "Key Takeaways" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <section id="a-new-direction-for-an-indian-athletics-" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          A new direction for an Indian athletics name
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">Two-time Asian Games silver medallist Harmilan Bains has announced that she has secured a tryout opportunity with WWE. The 28-year-old shared the update on 29 December, describing the move as a new challenge after her years in middle-distance running.</p>
+      </section>
+      <section id="from-the-track-to-the-wrestling-ring" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          From the track to the wrestling ring
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">Bains won silver medals in both the 800m and 1500m at the 2023 Hangzhou Asian Games. She said she wants to carry the same discipline and commitment from athletics into the wrestling environment.</p>
+      </section>
+      <section id="what-a-tryout-means" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          What a tryout means
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">A tryout gives WWE an opportunity to assess athletic ability, performance skills and suitability for professional wrestling. Bains has not announced a date for the process, and a tryout should not be confused with a confirmed contract or debut.</p>
+      </section>
+      <section id="a-demanding-transition" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          A demanding transition
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">Moving from track racing to sports entertainment involves a different mix of skills, including strength, movement, performance and in-ring training. Bains’ athletic background gives her a foundation, but the next stage will depend on the tryout and the development required for the new discipline.</p>
+      </section>
+      <section id="key-takeaways" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Key Takeaways
+        </h2>
+        <ul class="list-disc pl-6 text-slate-300 space-y-2">
+          <li>Harmilan Bains announced on 29 December that she had been selected for WWE tryouts.</li>
+          <li>She won two silver medals at the 2023 Hangzhou Asian Games in the 800m and 1500m.</li>
+          <li>The tryout date has not been publicly confirmed; selection for a tryout is not the same as signing a WWE contract.</li>
+        </ul>
+      </section>
+
+      <section id="sources" class="mb-8">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Sources
+        </h2>
+        <ul class="list-disc pl-6 text-slate-300 space-y-2">
+          <li>Moneycontrol / PTI – announcement and career background: <a href="https://www.moneycontrol.com/sports/harmilan-bains-double-asian-games-medallist-sets-sight-at-wwe-after-tv-debut-on-roadies-article-14113208.html" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline">www.moneycontrol.com</a></li>
+          <li>IANS report: <a href="https://www.thehawk.in/news/sports/asian-games-double-medallist-harmilan-bains-to-undergo-wwe-tryouts" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline">www.thehawk.in</a></li>
+        </ul>
+        <p class="text-xs text-slate-400 italic mt-6 pt-4 border-t border-slate-800">This article is an independent informational sports summary verified against the cited reporting. Please check official tournament boards for any subsequent schedule or squad updates.</p>
+      </section>
+    `
+  },
+  {
+    slug: 'pv-sindhu-ends-coaching-partnership-irwansyah-2026',
+    title: "PV Sindhu Ends Two-Year Coaching Partnership with Irwansyah",
+    shortTitle: "PV Sindhu Ends Two-Year Coaching Partnership with...",
+    metaTitle: "PV Sindhu Ends Coaching Partnership with Irwansyah in 2026",
+    metaDescription: "PV Sindhu confirmed the end of her two-year coaching partnership with Irwansyah, thanking him for helping her return to the badminton world’s top five.",
+    category: "Sports News",
+    readTime: '3 Min Read',
+    publishedDate: "29 December 2026",
+    isoDate: "2026-12-29T09:00:00+05:30",
+    author: "RAMJI247 IPL Editorial Desk",
+    heroImage: '/images/blog/ramji247ipl-com-2026-12-29-2.webp',
+    heroImageAlt: "Editorial illustration of a women’s badminton player lunging to return a shuttle on court",
+    heroImageCaption: "AI-generated editorial illustration; it does not depict PV Sindhu or a real tournament moment.",
+    heroImageWidth: 392,
+    heroImageHeight: 394,
+    summary: "PV Sindhu confirmed the end of her two-year coaching partnership with Irwansyah, thanking him for helping her return to the badminton world’s top five.",
+    tableOfContents: [
+      { id: "a-coaching-chapter-comes-to-an-end", label: "A coaching chapter comes to an end" },
+      { id: "a-period-of-rebuilding", label: "A period of rebuilding" },
+      { id: "what-comes-next", label: "What comes next" },
+      { id: "why-coaching-continuity-matters", label: "Why coaching continuity matters" },
+      { id: "key-takeaways", label: "Key Takeaways" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <section id="a-coaching-chapter-comes-to-an-end" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          A coaching chapter comes to an end
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">PV Sindhu has confirmed that she and Indonesian coach Irwansyah Adi Pratama will not continue their partnership. The two-time Olympic medallist shared the news on 29 December and thanked him for his work over the previous two years.</p>
+      </section>
+      <section id="a-period-of-rebuilding" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          A period of rebuilding
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">Sindhu credited Irwansyah with helping her rediscover consistency and return to the world’s top five. Their time together included two BWF World Tour titles and a renewed run of strong performances after a difficult period.</p>
+      </section>
+      <section id="what-comes-next" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          What comes next
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">The change marks another important decision in Sindhu’s preparation for the next phase of her career. Reports indicate that she will work with Jeppe and Tinna Ludvigsen at the Centre for Badminton Excellence in Bengaluru, under the broader training set-up led by Vimal Kumar.</p>
+      </section>
+      <section id="why-coaching-continuity-matters" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Why coaching continuity matters
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">Elite badminton demands technical precision, physical conditioning and a strong competition plan. A coaching change does not guarantee instant results, but it gives an athlete a chance to review training methods and set fresh priorities for the coming season.</p>
+      </section>
+      <section id="key-takeaways" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Key Takeaways
+        </h2>
+        <ul class="list-disc pl-6 text-slate-300 space-y-2">
+          <li>Sindhu confirmed that her two-year partnership with Irwansyah Adi Pratama has ended.</li>
+          <li>She credited the partnership with helping her climb back into the world’s top five.</li>
+          <li>Reports say she will continue training at Bengaluru’s Centre for Badminton Excellence under Jeppe and Tinna Ludvigsen.</li>
+        </ul>
+      </section>
+
+      <section id="sources" class="mb-8">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Sources
+        </h2>
+        <ul class="list-disc pl-6 text-slate-300 space-y-2">
+          <li>India Today – Sindhu confirms coaching split: <a href="https://www.indiatoday.in/sports/badminton/story/pv-sindhu-coach-irwansyah-end-two-year-partnership-confirmed-3070605-2026-12-29" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline">www.indiatoday.in</a></li>
+          <li>Revsportz – coaching partnership details: <a href="https://revsportz.in/coach-irwansyah-and-i-will-not-be-continuing-our-journey-together-pv-sindhu/" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline">revsportz.in</a></li>
+        </ul>
+        <p class="text-xs text-slate-400 italic mt-6 pt-4 border-t border-slate-800">This article is an independent informational sports summary verified against the cited reporting. Please check official tournament boards for any subsequent schedule or squad updates.</p>
+      </section>
+    `
+  },
+  {
     slug: 'vaishali-vantika-india-fide-world-rapid-championship-2026',
     title: "Vaishali and Vantika Keep India’s Hopes Alive at the FIDE World Rapid Championship",
     shortTitle: "Vaishali and Vantika Keep India’s Hopes Alive at the...",
