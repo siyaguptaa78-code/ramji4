@@ -22,6 +22,167 @@ export interface BlogPost {
 
 export const RAMJI4_BLOG_POSTS: BlogPost[] = [
   {
+    slug: 'sports-ministry-suspends-bfi-igu-governance-2027',
+    title: "Sports Ministry Suspends Boxing Federation and Golf Union, Orders Fresh Elections Within Six Months",
+    shortTitle: "Sports Ministry Suspends Boxing Federation and Golf...",
+    metaTitle: "Sports Ministry Suspends BFI and Indian Golf Union on January 1, 2027",
+    metaDescription: "India’s Sports Ministry suspended the Boxing Federation of India and Indian Golf Union, asking the IOA to form ad hoc committees and hold elections within six months.",
+    category: "Sports News",
+    readTime: '3 Min Read',
+    publishedDate: "1 January 2027",
+    isoDate: "2027-01-01T14:00:00+05:30",
+    author: "RAMJI247 IPL Editorial Desk",
+    heroImage: '/images/blog/ramji247ipl-com-2027-01-01-1.webp',
+    heroImageAlt: "Sports administrators seated at a formal meeting with federation documents and national sports emblem",
+    heroImageCaption: "AI-generated editorial illustration of a sports-governance meeting; it does not depict actual officials or the suspension order.",
+    heroImageWidth: 349,
+    heroImageHeight: 440,
+    summary: "India’s Sports Ministry suspended the Boxing Federation of India and Indian Golf Union, asking the IOA to form ad hoc committees and hold elections within six months.",
+    tableOfContents: [
+      { id: "government-steps-in-over-governance-conc", label: "Government steps in over governance concerns" },
+      { id: "what-happens-next", label: "What happens next" },
+      { id: "why-the-federations-were-suspended", label: "Why the federations were suspended" },
+      { id: "the-athlete-impact-is-the-key-issue", label: "The athlete impact is the key issue" },
+      { id: "key-takeaways", label: "Key Takeaways" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <section id="government-steps-in-over-governance-conc" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Government steps in over governance concerns
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">The Ministry of Youth Affairs and Sports has suspended the recognition of the Boxing Federation of India (BFI) and the Indian Golf Union (IGU), citing governance deficiencies and disputes within the organisations.</p>
+      </section>
+      <section id="what-happens-next" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          What happens next
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">The Indian Olympic Association has been directed to constitute ad hoc committees to manage the day-to-day affairs of both bodies. The committees are also expected to prepare governance-compliant constitutions and work towards fresh elections within six months.</p>
+      </section>
+      <section id="why-the-federations-were-suspended" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Why the federations were suspended
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">In the BFI’s case, the Ministry pointed to continuing disputes between senior office-bearers, conflicting administrative decisions and repeated legal proceedings. For the IGU, concerns included complaints about its election process and gaps between its amended constitution and the National Sports Governance Act, 2025.</p>
+      </section>
+      <section id="the-athlete-impact-is-the-key-issue" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          The athlete impact is the key issue
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">Federation disputes can affect selection processes, competition schedules and athlete support. The immediate priority will be ensuring that training, trials and international participation continue without unnecessary disruption while governance arrangements are reviewed.</p>
+      </section>
+      <section id="key-takeaways" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Key Takeaways
+        </h2>
+        <ul class="list-disc pl-6 text-slate-300 space-y-2">
+          <li>The Sports Ministry suspended recognition of the Boxing Federation of India and Indian Golf Union on 1 January 2027.</li>
+          <li>The IOA has been asked to appoint ad hoc committees to oversee day-to-day operations.</li>
+          <li>Both organisations have been directed to hold fresh elections within six months.</li>
+        </ul>
+      </section>
+
+      <section id="sources" class="mb-8">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Sources
+        </h2>
+        <ul class="list-disc pl-6 text-slate-300 space-y-2">
+          <li>The Indian Express – Ministry suspends BFI and IGU: <a href="https://indianexpress.com/article/sports/boxing-federation-golf-union-suspended-sports-ministry-11029137/" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline">indianexpress.com</a></li>
+          <li>ThePrint/PTI – governance reasons and interim committees: <a href="https://theprint.in/sport/bfi-igu-suspended-by-sports-ministry-over-governance-issues-infighting/3141632/" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline">theprint.in</a></li>
+        </ul>
+        <p class="text-xs text-slate-400 italic mt-6 pt-4 border-t border-slate-800">This article is an independent informational sports summary verified against the cited reporting. Please check official tournament boards for any subsequent schedule or squad updates.</p>
+      </section>
+    `
+  },
+  {
+    slug: 'vijay-hazare-trophy-quarter-finals-schedule-teams-2027',
+    title: "Vijay Hazare Trophy Quarter-Finals Begin January 2: Eight Teams Chase a Place in the Semi-Finals",
+    shortTitle: "Vijay Hazare Trophy Quarter-Finals Begin January 2:...",
+    metaTitle: "Vijay Hazare Trophy 2026-27 Quarter-Finals: Schedule and Teams",
+    metaDescription: "The Vijay Hazare Trophy quarter-finals begin January 2, with Mumbai, Vidarbha, Karnataka, Punjab and four other teams competing for semi-final places.",
+    category: "Sports News",
+    readTime: '3 Min Read',
+    publishedDate: "1 January 2027",
+    isoDate: "2027-01-01T09:00:00+05:30",
+    author: "RAMJI247 IPL Editorial Desk",
+    heroImage: '/images/blog/ramji247ipl-com-2027-01-01-2.webp',
+    heroImageAlt: "Domestic one-day cricket match underway with batter facing a fast bowler in front of spectators",
+    heroImageCaption: "AI-generated editorial illustration of domestic one-day cricket; it does not depict a specific Vijay Hazare Trophy match.",
+    heroImageWidth: 352,
+    heroImageHeight: 440,
+    summary: "The Vijay Hazare Trophy quarter-finals begin January 2, with Mumbai, Vidarbha, Karnataka, Punjab and four other teams competing for semi-final places.",
+    tableOfContents: [
+      { id: "the-knockout-stage-is-here", label: "The knockout stage is here" },
+      { id: "four-quarter-finals-to-watch", label: "Four quarter-finals to watch" },
+      { id: "karnataka-arrive-with-momentum", label: "Karnataka arrive with momentum" },
+      { id: "the-road-to-the-final", label: "The road to the final" },
+      { id: "key-takeaways", label: "Key Takeaways" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <section id="the-knockout-stage-is-here" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          The knockout stage is here
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">The group stage of the 2026–27 Vijay Hazare Trophy has concluded, with eight teams securing places in the Elite quarter-finals. India’s premier domestic one-day competition now moves into the knockout phase, where one poor session can end a team’s title hopes.</p>
+      </section>
+      <section id="four-quarter-finals-to-watch" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Four quarter-finals to watch
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">Mumbai face Uttar Pradesh and Vidarbha meet Chhattisgarh on 2 January. On 3 January, Karnataka take on Gujarat, while Punjab play Andhra. The fixtures are scheduled at venues in Vizianagaram and Visakhapatnam.</p>
+      </section>
+      <section id="karnataka-arrive-with-momentum" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Karnataka arrive with momentum
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">Karnataka were the only side to complete the group stage with a perfect record, winning all seven matches.</p>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">Mumbai and the other qualifiers will look to carry their group-stage form into the pressure of knockout cricket.</p>
+      </section>
+      <section id="the-road-to-the-final" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          The road to the final
+        </h2>
+        <p class="text-slate-300 leading-relaxed text-base md:text-lg mb-4">The semi-finals are scheduled for 5 and 6 January, with the final set for 8 January in Visakhapatnam. The tournament remains an important platform for domestic performers seeking national recognition in the 50-over format.</p>
+      </section>
+      <section id="key-takeaways" class="mb-10">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Key Takeaways
+        </h2>
+        <ul class="list-disc pl-6 text-slate-300 space-y-2">
+          <li>The Vijay Hazare Trophy Elite quarter-finals are scheduled for 2 and 3 January 2027.</li>
+          <li>The eight teams are Mumbai, Uttar Pradesh, Vidarbha, Chhattisgarh, Karnataka, Gujarat, Punjab and Andhra.</li>
+          <li>The final is scheduled for 8 January in Visakhapatnam.</li>
+        </ul>
+      </section>
+
+      <section id="sources" class="mb-8">
+        <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 border-b border-sky-500/30 pb-3 flex items-center gap-3">
+          <span class="w-2.5 h-8 bg-sky-500 rounded-full inline-block"></span>
+          Sources
+        </h2>
+        <ul class="list-disc pl-6 text-slate-300 space-y-2">
+          <li>BCCI – official Vijay Hazare Trophy fixtures: <a href="https://www.bcci.tv/series/domestic/ced75ae2-abed-493c-b104-54961536f0b8/vijay-hazare-trophy-elite-9249" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline">www.bcci.tv</a></li>
+          <li>IANS – group stage and quarter-final qualifiers: <a href="https://ianslive.in/vijay-hazare-trophy-jaiswal-matches-shaws-record-as-eight-teams-seal-quarter-final-spots--20261229181907" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline">ianslive.in</a></li>
+        </ul>
+        <p class="text-xs text-slate-400 italic mt-6 pt-4 border-t border-slate-800">This article is an independent informational sports summary verified against the cited reporting. Please check official tournament boards for any subsequent schedule or squad updates.</p>
+      </section>
+    `
+  },
+  {
     slug: 'harmilan-bains-wwe-tryouts-asian-games-medallist',
     title: "Asian Games Medallist Harmilan Bains Earns WWE Tryout Opportunity",
     shortTitle: "Asian Games Medallist Harmilan Bains Earns WWE...",
